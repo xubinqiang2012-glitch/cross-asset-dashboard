@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T08:18:31+00:00",
+  "fetched_at": "2026-11-30T23:23:05+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -40,13 +40,6 @@
     ],
     "blackrock": [
       {
-        "title": "Weekly market commentary - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
-        "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-        "summary": "Weekly market commentary BlackRock",
-        "source": "BlackRock"
-      },
-      {
         "title": "Fall Macro Outlook: Supply in Capital Markets 101 - BlackRock",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQmxXZVMyYVN2TzhDSFJac1JDa1U1eC1HR0Y3Y3RTU0VEZ2wwNUlWOGJseGNxN3BnOUpzYk4tbUZ6N0oyd3ZOOTFDdWt1aVdlcThnV1B2YXVXdnBjQ1BRa1o5T0xXUFV4NVhzbGdzbTA4c2x0ZkxTYS1ramVqMDdtMDBvVQ?oc=5",
         "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
@@ -54,25 +47,32 @@
         "source": "BlackRock"
       },
       {
-        "title": "Mega forces: An investment opportunity - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDdiQ09tMVNsMjFHck1LQUFZQjBIajVVMUlVdDMxd1d2M285T3h3VkgyS3ZiNWd3dmlvVXVubEFPTnNnRm5ib3ZvV3B4S0tWa3VtRUp4X016a1lGOUdqc2tXbDVGMWdLN0ZGOXlSSUlYUEFMVF9jVS1BRXdkZTNFaFNLVjhpYnFQWHZzcUxXYzE?oc=5",
-        "pubDate": "Fri, 31 Jul 2026 11:14:33 GMT",
-        "summary": "Mega forces: An investment opportunity BlackRock",
+        "title": "Weekly market commentary - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
+        "pubDate": "Fri, 31 Jul 2026 11:14:35 GMT",
+        "summary": "Weekly market commentary BlackRock",
         "source": "BlackRock"
       },
       {
-        "title": "Market Outlook April 2026: Get Paid to Wait - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWVVPeEtfcW94Z0VkU3BfWUt3MWY0WGI4M1Q1NVJQc0NKSTA3U0RqLXA0bUF5UnQzTlBxNi02SDgyRTlzVDAybE5Pdjl6MTZ3SHdHN3B5UHBpOTF2T01STVQwYmhXLTJ6SFBlOXB3bFAzM0ZoTEZYQnpiNl9xckduSVBlelg?oc=5",
-        "pubDate": "Fri, 08 May 2026 07:00:00 GMT",
-        "summary": "Market Outlook April 2026: Get Paid to Wait BlackRock",
-        "source": "BlackRock"
+        "title": "BlackRock says macro case for BTC is strengthening after record 'up week' volume of 439 million shares in IBIT - CoinDesk",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeVViQUZKNXVtcERHZ2NkcThSQmFTeXFsUXJ4aXJKMVA2ZmNJcVhQbDBqR2dQMlZZZzNjckd4dERxV1F0MV9CZkNqY0RtRzgxTzZ1R3JJOTVfTjhpNFIyRHFTa0pkSEhEYXpkSUx5cFd1WTQzb2Q2NmY4VGdveWxwbndhQzQ2NzZrM2QzTlUza1hKOUN2MURRb2NjQXhqMUE3bzlJbTktOFdrVFRqQ1VQYnNNb1pxTDZ0NGJCN2NJZlNOdHBVakVQUGlQcmx6Und3MnUwTmx5X254aTZJX0FuVHB3?oc=5",
+        "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
+        "summary": "BlackRock says macro case for BTC is strengthening after record 'up week' volume of 439 million shares in IBIT CoinDesk",
+        "source": "CoinDesk"
       },
       {
-        "title": "Hedge Fund Outlook - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0xQa1Nvd2xpUXR1Z3RpSzJKbjlpOEZheEtFenBENlY2UHVYWVRmNGlWc1ExdFlsZXhxZkdwZ0FkYUtKbnVPMk9zRzA3ZmRWZ0NmQ3NNVHNaTG1ydGpKVlB1OXB2MWt2Qm1OTmtMNUJCZ0tQdTFnLU00MTNjSkdJWDBOWklETnJC?oc=5",
-        "pubDate": "Thu, 09 Jul 2026 18:16:28 GMT",
-        "summary": "Hedge Fund Outlook BlackRock",
-        "source": "BlackRock"
+        "title": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation - Hedge Fund Alpha",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkZFVNUDJRUTNQRFNTcC1jMFBJNnlsdUVhS0NIM3VZNVVvZVNYT1JrX0c5V0ZiVnQ2S21teDVFZWE2cFdFdHdNMHdZZWJPVmZsdXo0S0tRdU40WE91WXdoRkRoMzFGYW5rMXFKbzdOZno1TjYxNlFjeEpfZw?oc=5",
+        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "summary": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation Hedge Fund Alpha",
+        "source": "Hedge Fund Alpha"
+      },
+      {
+        "title": "BlackRock: A broadening opportunity set for hedge funds is here - Alternatives Watch",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmdpRzJSNWpjUXVucGxYSGNibU9GRkljSHVncVgxYXJJamR4cWFUQzJvQndLNVUzYmd3RVF1a2dfSUt5WkE5Njd4UDhHMTZETXJrUFk4eTV6Vkw2d1FfeS1FaGN5M3RUZHdWQmlXTHpmak9zdnhXTEhOR1llanY4YmZFamE5TnAxb0dwM2V1NzhOcFpDZm9pSWFR?oc=5",
+        "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
+        "summary": "BlackRock: A broadening opportunity set for hedge funds is here Alternatives Watch",
+        "source": "Alternatives Watch"
       }
     ],
     "goldman": [
@@ -81,6 +81,13 @@
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUllN1FSYlhIRnY2ZmhhNzBBdEF5TWUyaXRWZ0stcTdwSFk3RWktSjhxZ0FVY1lhMDhYZFpHNXM2MVkzYWN5MXZNWk90TWdUUmRnZFVrdm9FekR0SkpPOWYxTFlmR1pxcjBwUEI2MFBkWGpGZHp1UkF6MVVoWnoyblhzRWY1NFdHX3hrS09iMm0xN2RpemdfaG9zOUlkS0pnUXpNZE9LeTZCeGtCdktmcQ?oc=5",
         "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
         "summary": "Global Macro Outlook: Steady Baseline, Downside Risks Goldman Sachs",
+        "source": "Goldman Sachs"
+      },
+      {
+        "title": "Global Sovereign Bond Issuance in 2027—Leveling Out - Goldman Sachs",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS2h0U2ZHRFkyVi1CLUlnRTVXVnNMcU9YSEJQOFQxQlZwRldxR0JNbUlsTlJVSmVaUzNrMENZRkRBYUQ2R3VSeVN0RU5fREhuMmFkaWdhWVkxSWppUThHMnRWdjNUVVY5bzBISXIyRUsxWHVPM2t3VmtjdmNUeU9PVl90TThJbm5taWJmbXZiblNnV0JFQTFuLXc5em5RWEhLUU9oSjN5bEtseXZtazQwc0hlMA?oc=5",
+        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+        "summary": "Global Sovereign Bond Issuance in 2027—Leveling Out Goldman Sachs",
         "source": "Goldman Sachs"
       },
       {
@@ -98,18 +105,11 @@
         "source": "Goldman Sachs Asset Management"
       },
       {
-        "title": "Macro Outlook 2026: Sturdy Growth, Stagnant Jobs, Stable Prices - Goldman Sachs",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMk9XMVNsVGFuUWYwcDduTnlUaktiRkRBbW5kekRwRFNjdEptVElSbUpwUFJSX3QwLThmVWk3ZDVkVld1dmtxN2tINGZndmpOTW5UV2NpWXVyNWxPdkJ3R1NUQVNuS0J6LWF1RThBWXJtNktRMHA2bkF0OUc1RmFydXBseFBPRW4wSzlNUkZpOUdxcDZvSTBNSnRqMlVURWRuVW9ma3V2VGgwdW1RY2VYSDdyRlZDRDZOZEdJcGln?oc=5",
-        "pubDate": "Mon, 22 Dec 2025 08:00:00 GMT",
-        "summary": "Macro Outlook 2026: Sturdy Growth, Stagnant Jobs, Stable Prices Goldman Sachs",
-        "source": "Goldman Sachs"
-      },
-      {
-        "title": "Market Know-How 4Q 2026: Yield Ahead - Goldman Sachs Asset Management",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56QlRSLUFNR0lra0dabzgxMTJwWkZRZzh4YnpLUFVncm0xSkZWN0pkaUpjdGY1MGtrVnJpR2gxQVkzNFhCMHJTcXItZk5KQUhBRkdZS0x5VzNMTXp3OEptRWxrWjBTTUdNZk83NVh3VlZRSU0?oc=5",
-        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "summary": "Market Know-How 4Q 2026: Yield Ahead Goldman Sachs Asset Management",
-        "source": "Goldman Sachs Asset Management"
+        "title": "Goldman Sachs Research: Decos Nominated to Head European Central Bank, Policy Continuity Remains Primary Focus with Gre… - 深潮TechFlow",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG1DVkUzQ0VQMElCTWpaUU1JWWU1VjdIR19hOEwtNVVrejZqNUV6R1RLa3MtN2ZNNkk4bnFUMUVSOVhlaks4V2d3TU9xa0JSVDZMVFR4Sl9HZTZBUDUxNE5kZXFnaHdHcWh1QWtfVXBtdkZFVWZSazBGd3g2bGpBU01TSDU4OUFPM09sVQ?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 05:44:11 GMT",
+        "summary": "Goldman Sachs Research: Decos Nominated to Head European Central Bank, Policy Continuity Remains Primary Focus with Gre… 深潮TechFlow",
+        "source": "深潮TechFlow"
       }
     ],
     "jpm": [
@@ -142,11 +142,11 @@
         "source": "J.P. Morgan Private Bank"
       },
       {
-        "title": "JPMorgan Analyst’s ‘Redacted’ Report Spells Out Fear of Trump - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0RxYlNOS3FTUjlaSVN6Rm03cFBOWHFkZDAxVjhiU2ZIS0N6dW1ZZWNrN2NTaTV3SXJMdVAxVVh4X1l5WVR3MUZrbVVsU0pNT0d2VXpJTXhqS0ZFMGtIaFZRVHY3Njhzc1JKNU5jV2Nwc1VYY0NPMGN6OU1ZZjVXRFBBSXhNT3M3c1VSeTlTTjl0MHVrb3NpR1djeEhzNzAwTWJLSkpYc0JNNy04X0tJSFJZaXNDVXItUnA4?oc=5",
-        "pubDate": "Thu, 10 Apr 2025 07:00:00 GMT",
-        "summary": "JPMorgan Analyst’s ‘Redacted’ Report Spells Out Fear of Trump Bloomberg.com",
-        "source": "Bloomberg.com"
+        "title": "JPMorgan's top strategist called out Icahn, Soros and other 'Armageddonists' who fuel recession fears - markets.businessinsider.com",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2tMeDBVR2lHSkhRT2tuX1AxaFFSX3JMYmoxYklOM210YUxkVTdQTlBjaENvMDlEUHNmaTFGaGpqWHR6TFNfNFJoenNfaGFmMnVhTUpxRGRsNlFNOXNjWm5mdVVCc0tkU1cwaFZQbW03MzB5STNtazBmek1EX01LbjQ1TU9wZ1c5UVVvYkFudWxpRjRVNWtubzZUajhEeUplVzJianRiOXVnMXY0MmctaVJoRngxN2FDbFRYQnIwdEhOdFViOFlqVjloT2l3Vzd3dk1JbE1XOA?oc=5",
+        "pubDate": "Wed, 13 Nov 2019 08:00:00 GMT",
+        "summary": "JPMorgan's top strategist called out Icahn, Soros and other 'Armageddonists' who fuel recession fears markets.businessinsider.com",
+        "source": "markets.businessinsider.com"
       }
     ],
     "ms": [
@@ -172,28 +172,21 @@
         "source": "Morgan Stanley"
       },
       {
-        "title": "Where Macro Meets Micro: Investing Through Structural Change - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQW5SMGNkaVpvNHNmRlUzYmMwM1RJdXhOTVdLTnB2T0w1U21HRzNXMHVURmpSTmhxVTdETWVMT3Z1Nkl3bEk2Y0UxQ3BqV3JmUWpDLS14c3QtOVlPUVlhOWhlM3hqUUd4NlRfVlVlcGE5NGVXWTJTVXhYNnEwRF9OYy1td2h1UzFNdUpTaUNZbms0NURrcTZOWXhmMm9tTkk?oc=5",
-        "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
-        "summary": "Where Macro Meets Micro: Investing Through Structural Change Morgan Stanley",
-        "source": "Morgan Stanley"
-      },
-      {
         "title": "Midyear Economic Outlook: AI Drives Resilient Growth - Morgan Stanley",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUVxdWIzZnIzVHI1MXQyQWs4T1ItVkhqTU5aNVJmaFdiX1dzRF94Y2tORG8xcWt6S3FITVRzMDhRcDRPQVh6YnZXd2thdjZ3S3RCTlpWYXpvZXZJaDc4XzlQTll4T2QyNmlWc0U3NzBLUFMwbWp6SER4SDVGZU1BQ1Nicw?oc=5",
         "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
         "summary": "Midyear Economic Outlook: AI Drives Resilient Growth Morgan Stanley",
         "source": "Morgan Stanley"
+      },
+      {
+        "title": "A Bull Case for Latin America - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa1dUTnpCOFBCVGtIUmlZTDloV1g2SFU3QTJ6cFNveDV6eHQ2b29rcjZ2d180Sm9nQzJhMW9uNHBSbzZ1cFRTM29iVWVmT1BNcHRjS3lfRDFFNWFnNFhvZVBUT1d5cUl5cUVJMVZRa1dnY1JqclJIN1RwSkdoNlVPVHVDcng1SEpxZnVCVFRkUkI0Z0pq?oc=5",
+        "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT",
+        "summary": "A Bull Case for Latin America Morgan Stanley",
+        "source": "Morgan Stanley"
       }
     ],
     "pimco": [
-      {
-        "title": "PIMCO: Geopolitics Shape Growth and Inflation - Funds Society",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFJYd0Qzb09CcjR4QzBZcndsSUVPbFJxaUUwekl3RXpNMTFQb3otMGl2RklRLUdseWpvOWFFWnhSbGl6eWZaa29weGRSYmZmQXhpbDRBbHlscW92LW1GMWJSbkZTMU1WXzBlQUNCeDlhRkM2U2MtVTUycGJmRncxODg5Y1BpZw?oc=5",
-        "pubDate": "Wed, 25 Nov 2026 07:00:50 GMT",
-        "summary": "PIMCO: Geopolitics Shape Growth and Inflation Funds Society",
-        "source": "Funds Society"
-      },
       {
         "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A0d1BSOE13dnp1MTNTZ08yMnZlZ20zNDF0OXBMcDBKZXVwSUh2SU00VU1Ybm9xSTJyM1llbk10dHVOSEJDYURZc0pwbDdONG5fNHE2Ukh3eFRkNU5UeTJkaWN3ZjZVeFVFRG1nejZqT1IwT0pCaHA0c1VMY1hxOUp4NGlNcTItVVRJY1JVLUVUSjNRUEx5NFd0S0NkV0hTUXBhZWpiaw?oc=5",
@@ -202,25 +195,32 @@
         "source": "Morningstar"
       },
       {
-        "title": "How the world's biggest bond managers are investing in a tumultuous market - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXp6bkk4UG1DMzdvTEhNb0Y2cGRGaVpZRFpIejg5TmtqVWpxRGtRTWZKY2wwWE5zVDhOMUhKVm5ZMTZDQWRVb2ZZZ3BuZzUwMlRiQWgwNEthZk0tQ2pYcFBmSlhMYzN3Mkg5VWNMaXY3X2hNc1d1MDBJVklYTURqVFdCUDJsZGFBWkdEejJMZmNaUVd5c1NxXzJ6cTlUd3FZUXZtNmFwNGwweC1jdTMwbUpGR0lxQQ?oc=5",
-        "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT",
-        "summary": "How the world's biggest bond managers are investing in a tumultuous market Reuters",
-        "source": "Reuters"
+        "title": "PIMCO: Geopolitics Shape Growth and Inflation - Funds Society",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFJYd0Qzb09CcjR4QzBZcndsSUVPbFJxaUUwekl3RXpNMTFQb3otMGl2RklRLUdseWpvOWFFWnhSbGl6eWZaa29weGRSYmZmQXhpbDRBbHlscW92LW1GMWJSbkZTMU1WXzBlQUNCeDlhRkM2U2MtVTUycGJmRncxODg5Y1BpZw?oc=5",
+        "pubDate": "Wed, 25 Nov 2026 07:00:50 GMT",
+        "summary": "PIMCO: Geopolitics Shape Growth and Inflation Funds Society",
+        "source": "Funds Society"
       },
       {
-        "title": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields - Bloomberg.com",
+        "title": "PIMCO Sees AI-fueled resilience and a rare fixed income window for 2026 - Wealth Professional",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWhOTElxWkt1SGJUME83QjFGeWN1c1BQNVlYRUZXeFlfMk9zOXdLYjhjdXBuNXpNN1A4MUp2OVFoRjJ3eVBKUHlodkN5UHFYM2hlS3hHNkdRWFVwYVJGR1BmMk1PNmxSY0tjVjJMaHhEX2diNi1zVFRuZk5uVmRubGg5cnZzOFRXaVpQZzN1aFp6ZFM2N0hBYmlOdUNPbDFNN3Q2QURQYnFpaE1zTHVtWWt0eFFKUDl0QzBFMUtkaEFReWQ1RW9VWnB6Yw?oc=5",
+        "pubDate": "Wed, 14 Jan 2026 08:00:00 GMT",
+        "summary": "PIMCO Sees AI-fueled resilience and a rare fixed income window for 2026 Wealth Professional",
+        "source": "Wealth Professional"
+      },
+      {
+        "title": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields - Bloomberg",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3ZIMGF0RUppLTZSMkZ2c1dpbjZBR09LNmxRTEpmXzBmNWZpNkRZc3NkVlUzcUx0SlVSeGlOUDdNMEE0SmJkaGdzbDFlMnQ4d2gtZlRYNjR1azBxOGszcURyaENtYU5NLTZRLUYwTXNhSi15bEs4ZXo2WkVMQnVvYUxWaTJydFl5alhXWXVCaVhoN2o4YTEyTGVmV1RCal8zTzdVdE9SWXdNWmkwUWVR?oc=5",
         "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
-        "summary": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields Bloomberg.com",
-        "source": "Bloomberg.com"
+        "summary": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields Bloomberg",
+        "source": "Bloomberg"
       },
       {
-        "title": "PIMCO's Jerome Schneider on what's driving inflows into fixed income - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDNQcDhNaF9fenNlTklodVRMSHdvNlNsNG01eXdra0ZjbHNRc3p5YTduVXk0ZXNvZmpVMHgwYmdoemRXaFA3S1o2ZkZqYzJWMUdaYVA5S1RtbG5hQm9fLUxfODY5RWh3UXBPMktyQjhYemxHZFRwRTZYLVN0dHNVSFU2b1NSOVNqTW10SC1KWTN4Z0pweTFqTHJRMlBjUHFCZUlZc0ZFYUg0blBBLXc?oc=5",
-        "pubDate": "Tue, 25 Mar 2025 07:00:00 GMT",
-        "summary": "PIMCO's Jerome Schneider on what's driving inflows into fixed income CNBC",
-        "source": "CNBC"
+        "title": "PFL: Decent Income Fund From PIMCO With 14.5% Yield, But With Better Alternatives - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUkkxQVFjTjVUUG9xQjgwSlpNd1NLbjJTb2FkSm9nVGcySlRIa05ycnoxU1c0R3BoZ1JCWjdjZEI3RE5XUXZtaVItb0h2dnc2TlRHSVNfbTJDVFlmTE81VzBlMnJlRS1YTHhvTWJQY2t3UXMzRWpWczhkc2RPRFVsbmhMYVp0cmNvNmZEZV9KT3BsRzd4M0k4akJ5ZVlfSmQwclY2SllKal8weVg4akZUSVplUjdQTmpabUkzMl9waFdQM2tKR0E?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "summary": "PFL: Decent Income Fund From PIMCO With 14.5% Yield, But With Better Alternatives Seeking Alpha",
+        "source": "Seeking Alpha"
       }
     ],
     "fed": [
@@ -262,11 +262,11 @@
     ],
     "wgc": [
       {
-        "title": "Central Banks Bought More Gold in the First Nine Months of 2026 - EBC Financial Group",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZibDE0RW8taVpaRUFoRTZjUDdoRDR3U2JrZHJ2ZFJkZ1psRGdhZUotZGZaVy1yZHQxSXN0U3h3d0dWZ0ZpcXpOWHFNb3JoeWZucmlTRHFGd2xNRDByUkRiT3A2Mk1wSkh6aEJOSlBkQVZTUElpSTNBMXpjenZRQ0tFUnAzRjkwd0ozSEYxRjhqdUU?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 09:37:00 GMT",
-        "summary": "Central Banks Bought More Gold in the First Nine Months of 2026 EBC Financial Group",
-        "source": "EBC Financial Group"
+        "title": "Central Banks Accelerated Gold Buying in Third Quarter - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE5ITWFudmVrYUgyekVzeUp1YkVlYTBkY0pZbTJSUFhraGRFRXdpczRWODFrOUpRRHQwU3VlbmJnNGk1ekV3MUpfOFJoa2liOEEtNEZDSEZQZDlUWENqa1NlaHJjZ25VYTNtMGVDQ2kxa3hJV25pZkxjTUJKandqeUgyUmJCaGpJWU8yaHBMQ2l4M19qRnFPYS1SSEZTMlF6ZFBubmRPMDgxUDFzbmtiaA?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "summary": "Central Banks Accelerated Gold Buying in Third Quarter WSJ",
+        "source": "WSJ"
       },
       {
         "title": "China buys gold for two straight years as central bank demand remains a key pillar of support - Kitco",
@@ -290,11 +290,11 @@
         "source": "World Gold Council"
       },
       {
-        "title": "Central Banks Accelerated Gold Buying in Third Quarter - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE5ITWFudmVrYUgyekVzeUp1YkVlYTBkY0pZbTJSUFhraGRFRXdpczRWODFrOUpRRHQwU3VlbmJnNGk1ekV3MUpfOFJoa2liOEEtNEZDSEZQZDlUWENqa1NlaHJjZ25VYTNtMGVDQ2kxa3hJV25pZkxjTUJKandqeUgyUmJCaGpJWU8yaHBMQ2l4M19qRnFPYS1SSEZTMlF6ZFBubmRPMDgxUDFzbmtiaA?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-        "summary": "Central Banks Accelerated Gold Buying in Third Quarter WSJ",
-        "source": "WSJ"
+        "title": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQjRORzU4eXMyNjBhcy1tNHU3NXRhRjFPQnFIem5Ba1psakVwWlZUTWZFWkNnZmpvNm4tYXRyOWRrc3p0Yi13X09NVkg5NDBOSS12N05ienp2RmRhNWoxb0Q1eElXWU1EZl9QeGdYXzh2a0lGRWg1SmVlSmpBekt2dmZTOEdicDZzQ2NGdVZaTzRkWFI5Y2c?oc=5",
+        "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
+        "summary": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights World Gold Council",
+        "source": "World Gold Council"
       }
     ]
   },
