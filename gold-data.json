@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-04T19:02:53+00:00",
+  "fetched_at": "2026-12-05T02:25:47+00:00",
   "values": {
-    "real_yield": 2.91
+    "real_yield": 2.95
   },
   "source_dates": {
-    "real_yield": "2026-12-02"
+    "real_yield": "2026-12-03"
   },
   "errors": {
     "gold": "HTTP Error 404: Not Found",
