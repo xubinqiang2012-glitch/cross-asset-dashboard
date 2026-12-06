@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T20:07:32+00:00",
+  "fetched_at": "2026-12-06T06:44:03+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -188,18 +188,18 @@
     ],
     "pimco": [
       {
-        "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A0d1BSOE13dnp1MTNTZ08yMnZlZ20zNDF0OXBMcDBKZXVwSUh2SU00VU1Ybm9xSTJyM1llbk10dHVOSEJDYURZc0pwbDdONG5fNHE2Ukh3eFRkNU5UeTJkaWN3ZjZVeFVFRG1nejZqT1IwT0pCaHA0c1VMY1hxOUp4NGlNcTItVVRJY1JVLUVUSjNRUEx5NFd0S0NkV0hTUXBhZWpiaw?oc=5",
-        "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "summary": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World Morningstar",
-        "source": "Morningstar"
-      },
-      {
         "title": "PIMCO: Geopolitics Shape Growth and Inflation - Funds Society",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFJYd0Qzb09CcjR4QzBZcndsSUVPbFJxaUUwekl3RXpNMTFQb3otMGl2RklRLUdseWpvOWFFWnhSbGl6eWZaa29weGRSYmZmQXhpbDRBbHlscW92LW1GMWJSbkZTMU1WXzBlQUNCeDlhRkM2U2MtVTUycGJmRncxODg5Y1BpZw?oc=5",
         "pubDate": "Wed, 25 Nov 2026 07:00:50 GMT",
         "summary": "PIMCO: Geopolitics Shape Growth and Inflation Funds Society",
         "source": "Funds Society"
+      },
+      {
+        "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A0d1BSOE13dnp1MTNTZ08yMnZlZ20zNDF0OXBMcDBKZXVwSUh2SU00VU1Ybm9xSTJyM1llbk10dHVOSEJDYURZc0pwbDdONG5fNHE2Ukh3eFRkNU5UeTJkaWN3ZjZVeFVFRG1nejZqT1IwT0pCaHA0c1VMY1hxOUp4NGlNcTItVVRJY1JVLUVUSjNRUEx5NFd0S0NkV0hTUXBhZWpiaw?oc=5",
+        "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
+        "summary": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World Morningstar",
+        "source": "Morningstar"
       },
       {
         "title": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields - Bloomberg.com",
@@ -269,6 +269,13 @@
         "source": "Kitco"
       },
       {
+        "title": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmEyRU55YUMyODZqUWpnVk4wdzBCamt3VkFFek1FV01Sc0F1eFlkR0FfZURwbWdZN0RxeUVQWTdCbGpWWE53RkpKM0VTSlpuSnl2am5OaVZET0huRWF6OXFFRkZ4MjlkNm5XcnJBS2Y3V25mQ2pWbExYUmQ5M2d1OFVPRnUxeGRFY0VTUQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 10:10:00 GMT",
+        "summary": "Central Bank Gold Buying Marches On In October Seeking Alpha",
+        "source": "Seeking Alpha"
+      },
+      {
         "title": "China buys gold for two straight years as central bank demand remains a key pillar of support - Kitco",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcnMwUHdaakNobncwZG8wWE41M290UThlMmQxQV84UkRuNThLMDdwcU9JWWVKTVUtN0hiWS1nNDNqYUVocXdYZVdjSlpUN0FjamdpRGtFSmNIbk9ITGl3Q0Q4LTJ0WC1BTW03cDBIaTY5MldITlJDVVlsdVZQZkpqelJfSnpSeF9MWGRnOTZXWndsdmFIVjc5bEVNZ28zWThaaXI4VVVuVWxGbmtVOUZfZ24tdmlZX1RUbTA0?oc=5",
         "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
@@ -288,13 +295,6 @@
         "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
         "summary": "China gold market update: Robust demand in October | Post by Ray Jia | Insights World Gold Council",
         "source": "World Gold Council"
-      },
-      {
-        "title": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmEyRU55YUMyODZqUWpnVk4wdzBCamt3VkFFek1FV01Sc0F1eFlkR0FfZURwbWdZN0RxeUVQWTdCbGpWWE53RkpKM0VTSlpuSnl2am5OaVZET0huRWF6OXFFRkZ4MjlkNm5XcnJBS2Y3V25mQ2pWbExYUmQ5M2d1OFVPRnUxeGRFY0VTUQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 10:10:00 GMT",
-        "summary": "Central Bank Gold Buying Marches On In October Seeking Alpha",
-        "source": "Seeking Alpha"
       }
     ]
   },
