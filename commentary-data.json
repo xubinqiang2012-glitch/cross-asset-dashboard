@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T06:44:03+00:00",
+  "fetched_at": "2026-12-06T20:07:33+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -8,13 +8,6 @@
         "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
         "summary": "Bridgewater's flagship macro fund posts double-digit gains this year, sources say Reuters",
         "source": "Reuters"
-      },
-      {
-        "title": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU0xCMTNkV0ZhT1VxSVlEaWlWNzdfMjdTQUpHclczNm1wdWNyc1Z1ZWNGSVcwYWQ2ZThVU1pWaktEU21iNHhzeHZtcm42OW9VTHRFczZMTjhxYnJoT05XN2N3MEdDcHlUZktyRFQxa3Y3Y3JPbUtHYVd0di1kRnJOb0V2Z044bzYyOFNWLTR2dWoyeFF0bC1wbTNEbmVUYzFsaUNNaHZJMHUxWHlYX09WNTJsTnFsMmNack9FaUx6M2lfZXpYRmxkbG1sRXRvNkdySlRWa0NORi1sSXQ1Y0FRNDhZZHNsMVJwNGk5dFU2a21NVm1IUmJiSWRSNA?oc=5",
-        "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
-        "summary": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them 24/7 Wall St.",
-        "source": "24/7 Wall St."
       },
       {
         "title": "Atlantic Council Names Eka Zhao and Yusuf Jailani 2026-27 Millennium Fellows - Bridgewater Associates",
@@ -36,6 +29,13 @@
         "pubDate": "Tue, 18 Aug 2026 07:00:00 GMT",
         "summary": "Bridgewater China Withstands Rout That Left Quants Reeling Bloomberg.com",
         "source": "Bloomberg.com"
+      },
+      {
+        "title": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU0xCMTNkV0ZhT1VxSVlEaWlWNzdfMjdTQUpHclczNm1wdWNyc1Z1ZWNGSVcwYWQ2ZThVU1pWaktEU21iNHhzeHZtcm42OW9VTHRFczZMTjhxYnJoT05XN2N3MEdDcHlUZktyRFQxa3Y3Y3JPbUtHYVd0di1kRnJOb0V2Z044bzYyOFNWLTR2dWoyeFF0bC1wbTNEbmVUYzFsaUNNaHZJMHUxWHlYX09WNTJsTnFsMmNack9FaUx6M2lfZXpYRmxkbG1sRXRvNkdySlRWa0NORi1sSXQ1Y0FRNDhZZHNsMVJwNGk5dFU2a21NVm1IUmJiSWRSNA?oc=5",
+        "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
+        "summary": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them 24/7 Wall St.",
+        "source": "24/7 Wall St."
       }
     ],
     "blackrock": [
@@ -188,18 +188,18 @@
     ],
     "pimco": [
       {
-        "title": "PIMCO: Geopolitics Shape Growth and Inflation - Funds Society",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFJYd0Qzb09CcjR4QzBZcndsSUVPbFJxaUUwekl3RXpNMTFQb3otMGl2RklRLUdseWpvOWFFWnhSbGl6eWZaa29weGRSYmZmQXhpbDRBbHlscW92LW1GMWJSbkZTMU1WXzBlQUNCeDlhRkM2U2MtVTUycGJmRncxODg5Y1BpZw?oc=5",
-        "pubDate": "Wed, 25 Nov 2026 07:00:50 GMT",
-        "summary": "PIMCO: Geopolitics Shape Growth and Inflation Funds Society",
-        "source": "Funds Society"
-      },
-      {
         "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A0d1BSOE13dnp1MTNTZ08yMnZlZ20zNDF0OXBMcDBKZXVwSUh2SU00VU1Ybm9xSTJyM1llbk10dHVOSEJDYURZc0pwbDdONG5fNHE2Ukh3eFRkNU5UeTJkaWN3ZjZVeFVFRG1nejZqT1IwT0pCaHA0c1VMY1hxOUp4NGlNcTItVVRJY1JVLUVUSjNRUEx5NFd0S0NkV0hTUXBhZWpiaw?oc=5",
         "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
         "summary": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World Morningstar",
         "source": "Morningstar"
+      },
+      {
+        "title": "PIMCO: Geopolitics Shape Growth and Inflation - Funds Society",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFJYd0Qzb09CcjR4QzBZcndsSUVPbFJxaUUwekl3RXpNMTFQb3otMGl2RklRLUdseWpvOWFFWnhSbGl6eWZaa29weGRSYmZmQXhpbDRBbHlscW92LW1GMWJSbkZTMU1WXzBlQUNCeDlhRkM2U2MtVTUycGJmRncxODg5Y1BpZw?oc=5",
+        "pubDate": "Wed, 25 Nov 2026 07:00:50 GMT",
+        "summary": "PIMCO: Geopolitics Shape Growth and Inflation Funds Society",
+        "source": "Funds Society"
       },
       {
         "title": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields - Bloomberg.com",
@@ -283,17 +283,17 @@
         "source": "Kitco"
       },
       {
-        "title": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWlXZjNwd3lZSkZxNHE3Z0xRWlpObmVPcHJ4dnlSTVp2dXNYeU9jVDJ4RU8wRmlocFZVaFBBb0N3QzdhY0gtT2pldWZ5UkEybHJhcTB6cTJ2TEFROTM3ZHA1R0U2TUNrY2tLVm82TnllZW1IeFctb2w1OVZxWDRreV9QY2t3ajU1RXg2dkN0YWQxQQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:59:20 GMT",
-        "summary": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights World Gold Council",
-        "source": "World Gold Council"
-      },
-      {
         "title": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX01TX2R4cG4wLTNVNTBJcWI5UWdhTDdXRi12cVA5N2NoZHJFbkpmZ3d0Smx2WHdMVHozR2NTQUwwYkRLVjVpdVZrZ1NQQ0VlRzNTSm5GX2hCeGhBRlE5eVJCS2xEcTl2dC1GQXZJZlNUbHJxZ09BVkh1bWlUZ05PNndSN2dWLXZUQjNFLUZTRXFtYmktWnpnWl9n?oc=5",
         "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
         "summary": "China gold market update: Robust demand in October | Post by Ray Jia | Insights World Gold Council",
+        "source": "World Gold Council"
+      },
+      {
+        "title": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWlXZjNwd3lZSkZxNHE3Z0xRWlpObmVPcHJ4dnlSTVp2dXNYeU9jVDJ4RU8wRmlocFZVaFBBb0N3QzdhY0gtT2pldWZ5UkEybHJhcTB6cTJ2TEFROTM3ZHA1R0U2TUNrY2tLVm82TnllZW1IeFctb2w1OVZxWDRreV9QY2t3ajU1RXg2dkN0YWQxQQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:59:20 GMT",
+        "summary": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights World Gold Council",
         "source": "World Gold Council"
       }
     ]
