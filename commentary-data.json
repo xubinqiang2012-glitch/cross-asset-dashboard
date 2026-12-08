@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T07:40:57+00:00",
+  "fetched_at": "2026-12-08T20:24:17+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -40,10 +40,10 @@
     ],
     "blackrock": [
       {
-        "title": "Fall Macro Outlook: Supply in Capital Markets 101 - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQmxXZVMyYVN2TzhDSFJac1JDa1U1eC1HR0Y3Y3RTU0VEZ2wwNUlWOGJseGNxN3BnOUpzYk4tbUZ6N0oyd3ZOOTFDdWt1aVdlcThnV1B2YXVXdnBjQ1BRa1o5T0xXUFV4NVhzbGdzbTA4c2x0ZkxTYS1ramVqMDdtMDBvVQ?oc=5",
-        "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
-        "summary": "Fall Macro Outlook: Supply in Capital Markets 101 BlackRock",
+        "title": "Weekly market commentary - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
+        "summary": "Weekly market commentary BlackRock",
         "source": "BlackRock"
       },
       {
@@ -61,10 +61,10 @@
         "source": "BigGo Finance"
       },
       {
-        "title": "Weekly market commentary - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
-        "pubDate": "Fri, 31 Jul 2026 11:14:35 GMT",
-        "summary": "Weekly market commentary BlackRock",
+        "title": "Fall Macro Outlook: Supply in Capital Markets 101 - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQmxXZVMyYVN2TzhDSFJac1JDa1U1eC1HR0Y3Y3RTU0VEZ2wwNUlWOGJseGNxN3BnOUpzYk4tbUZ6N0oyd3ZOOTFDdWt1aVdlcThnV1B2YXVXdnBjQ1BRa1o5T0xXUFV4NVhzbGdzbTA4c2x0ZkxTYS1ramVqMDdtMDBvVQ?oc=5",
+        "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
+        "summary": "Fall Macro Outlook: Supply in Capital Markets 101 BlackRock",
         "source": "BlackRock"
       },
       {
@@ -82,6 +82,13 @@
         "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
         "summary": "Global Macro Outlook: Steady Baseline, Downside Risks Goldman Sachs",
         "source": "Goldman Sachs"
+      },
+      {
+        "title": "US Market Pulse: 10 for 2027 - Goldman Sachs Asset Management",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KMEdjQUdsUmJtNWdoa0ZPYnZkYVJnOXJRa0RqM0xuT0lWZkZ4NlpVcC1aeGU3NjY0RmpZYmh4am1OelZGcHFnYVFIcmRLTXFBZV9YZ28wNHNHUWJKNXBPZ01MMmQxOHRuVmtydnhNWQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "summary": "US Market Pulse: 10 for 2027 Goldman Sachs Asset Management",
+        "source": "Goldman Sachs Asset Management"
       },
       {
         "title": "The Global Economy Is Forecast to Grow 2.8% in 2027 as Oil Prices Decline - Goldman Sachs",
@@ -102,13 +109,6 @@
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVncwVWdFNkk4NnRjbENhTDQwWDlIMklGS19CWVNmM3RwbC11M2l4amROS3IyVG1SbXJUQWZwbWp4OWZjVjh5TWlaaWFaUG9tQWRuZVZPUHZDcU5CaVRHMzhLUS1RYjdkNTdkVml2a2xOandyT25fTTVUZHJhWjVGWkw0djNPMlpicE4xaUp6N3dsN3ZJVHNZNHl0bFZSR1NLU1N2WlU4WlZFWExhZ3JxWg?oc=5",
         "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
         "summary": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows Goldman Sachs",
-        "source": "Goldman Sachs"
-      },
-      {
-        "title": "Macro Outlook 2026: Sturdy Growth, Stagnant Jobs, Stable Prices - Goldman Sachs",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMk9XMVNsVGFuUWYwcDduTnlUaktiRkRBbW5kekRwRFNjdEptVElSbUpwUFJSX3QwLThmVWk3ZDVkVld1dmtxN2tINGZndmpOTW5UV2NpWXVyNWxPdkJ3R1NUQVNuS0J6LWF1RThBWXJtNktRMHA2bkF0OUc1RmFydXBseFBPRW4wSzlNUkZpOUdxcDZvSTBNSnRqMlVURWRuVW9ma3V2VGgwdW1RY2VYSDdyRlZDRDZOZEdJcGln?oc=5",
-        "pubDate": "Mon, 22 Dec 2025 08:00:00 GMT",
-        "summary": "Macro Outlook 2026: Sturdy Growth, Stagnant Jobs, Stable Prices Goldman Sachs",
         "source": "Goldman Sachs"
       }
     ],
@@ -142,11 +142,11 @@
         "source": "Chase Bank"
       },
       {
-        "title": "Eye On The Market Outlook 2024: Pillow Talk - J.P. Morgan",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa29QN0ZiZGtZblR4cWtybEhuck02cVUzanR4b2V4R0RUQ08wQldQaEhKamNLcXBZMTZvUHhFQWI1NVdIalpwek5xMmZlYTlmM2pzSmlaZVNCTWszUFN3cGJsazM4TElFMWZobFNvQWRlb3k4VTJwbmlmeTB5TVhYNmxSamhpVjVoVDlTdkxQdDA2RTA?oc=5",
-        "pubDate": "Mon, 01 Jan 2024 08:00:00 GMT",
-        "summary": "Eye On The Market Outlook 2024: Pillow Talk J.P. Morgan",
-        "source": "J.P. Morgan"
+        "title": "J.P. Morgan’s Michael Cembalest Finds ‘Warning Signs’ in Hedge Funds - Institutional Investor",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX2NRMUM4SzZ6SXB5MzJMeWdBTE9zdndYdXMxaEhOb1hlSURVdXFIZUxfWGp6SFJqbDA1TTRCek9LTFB5aGlVNW9oa0VwcG5UWVIzbzl3bmNRN0RKWUUzQ0RDamhtcnA0N0JpZWVac25IVnVacTN2Z3pmUkF1MmdISEdqbVRJZEFTYnlBNC10ZXJ6YTVWSDlkRm9QTmpkQUdTNF9DN0hyZTd1QQ?oc=5",
+        "pubDate": "Mon, 08 Dec 2025 08:00:00 GMT",
+        "summary": "J.P. Morgan’s Michael Cembalest Finds ‘Warning Signs’ in Hedge Funds Institutional Investor",
+        "source": "Institutional Investor"
       }
     ],
     "ms": [
@@ -172,17 +172,17 @@
         "source": "Morgan Stanley"
       },
       {
+        "title": "China stocks could slide 15% before bottom, Morgan Stanley says - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDZTdjhVTDhkOEJ3c0RJdkVNYWprVmFqcG9FSkIzUDJNUlNjdXRZYzBzMlF0Y0lJb283VjNRNk9QcUtKX0tHQnRnODhBMnlIMWpGdlBCcnFlYlpSZ0VUZ0hPT1ZfSGVrRFVpYURxX2F3MzdDejlYbmdFTElvM1A5QkJWZFM4UnRNeE52VFVlUkNJcWpRS2dzcFRzVE9RRFV1enZVWUtVdTIwc21sTVJYMjRhMGgtY0xEa2JKclYydDZiVEt30gHEAUFVX3lxTFBoU2QyOHN0TFRMS2RsSy1OUVpqbm5qa3NCNUVUNmJ5MHl1OGhCdTdONWVjQWZsdFdvZ1hRLTBSZ3BQZkhpandOOU9wN1lEV2xhdUJmMTluRmg2by1MMk1WenI4UTVhd1hxTTRLMHpSbEVpbFF3bm1COFV2cTJZZG1lbzhhLTcxQU16WE13OE9xa0lBRFhnbTZhNkFJUXNFaU9ialpBUUhXWEwyUWFQWDkyVWpQbUVjMm05WVZaQVB6UGFtVko?oc=5",
+        "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
+        "summary": "China stocks could slide 15% before bottom, Morgan Stanley says South China Morning Post",
+        "source": "South China Morning Post"
+      },
+      {
         "title": "Midyear Economic Outlook: AI Drives Resilient Growth - Morgan Stanley",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUVxdWIzZnIzVHI1MXQyQWs4T1ItVkhqTU5aNVJmaFdiX1dzRF94Y2tORG8xcWt6S3FITVRzMDhRcDRPQVh6YnZXd2thdjZ3S3RCTlpWYXpvZXZJaDc4XzlQTll4T2QyNmlWc0U3NzBLUFMwbWp6SER4SDVGZU1BQ1Nicw?oc=5",
         "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
         "summary": "Midyear Economic Outlook: AI Drives Resilient Growth Morgan Stanley",
-        "source": "Morgan Stanley"
-      },
-      {
-        "title": "Macro Outlook: Finding Investment Opportunities Across Shifting Global Macro Climates - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ3ZJejZLSG5kcU1ybklxUk9KYXJ1LWhtd19WSEdtQjNiNElLOUFXbkpSR3E5MHV4SVJqVnZEU1RRdXJINjRUUjNsbWVfUmN1aWc2ekZ5Tkh2dzVHaVZKdUZwM0NWbTVjWklFOWdudWp6ekg4QjQ3cTFqRHBnU0p2YkxTWk92ZVJFNjFTdS12ZXdrTEtZSnNhdkVyd0JZbFhuUWRqNW9MZHh5M1RDSjI1TzlIcW5VRVB5ODh0azlFZVI1VHhCQzVoLWN6ZkpjXzRqakE?oc=5",
-        "pubDate": "Mon, 12 Jan 2026 08:00:00 GMT",
-        "summary": "Macro Outlook: Finding Investment Opportunities Across Shifting Global Macro Climates Morgan Stanley",
         "source": "Morgan Stanley"
       }
     ],
@@ -216,11 +216,11 @@
         "source": "Seeking Alpha"
       },
       {
-        "title": "Fed preview: Experts see a pause today, not the end of hikes - RankiaPro",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpaVhUU0t6SEtySkoycEg0UjFndlRlQjZidVpkQ0l6UmxMRHp0UEt2YndpY2ZMNnBlNDBFLVlBLTQxSFJ2NjdQVUlsWU9ha1ZXSlhpVnZ0alJMSFI3YUJzX1RMTTVzaUNmV0pKNTJFNldhLUJzcGc?oc=5",
-        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-        "summary": "Fed preview: Experts see a pause today, not the end of hikes RankiaPro",
-        "source": "RankiaPro"
+        "title": "Pimco Warns a Wave of Defaults Is Coming for Low-Quality Borrowers - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRldqNmhXVEpEWk1KUWlTUi1vVDg2NmUwOTFJLTVQT1JHazZrZXduWkRQY2c5bVdCTGFfWFdwb1BscmlVRTFJVnJyVHNTNmZPeEp1QjJSM0Z3WEUzSE5fTjltcVh2TGs1M2VicWlNdGtSd3ppM3o2WE81dmNCZUdnTEVKZXp2cHE2a2Z2YnNXUmZTdEI0VmtfVnRWQ0R4RFJZS01QQ3lCOF81aVNkNGw0?oc=5",
+        "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "summary": "Pimco Warns a Wave of Defaults Is Coming for Low-Quality Borrowers Bloomberg.com",
+        "source": "Bloomberg.com"
       }
     ],
     "fed": [
