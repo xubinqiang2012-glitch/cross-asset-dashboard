@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T01:29:46+00:00",
+  "fetched_at": "2026-12-12T14:14:38+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -17,11 +17,11 @@
         "source": "Bridgewater Associates"
       },
       {
-        "title": "Bridgewater China Withstands Rout That Left Quants Reeling - Bloomberg.com",
+        "title": "Bridgewater China Withstands Rout That Left Quants Reeling - Bloomberg",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3hFbzVQRWF6WWRsdWZReW0tV3B2ckwyRVUwQm9jWVdvRDhFZkY4TF9IZW9xRktKd0FEUzNESExIMTkxTzdoRTB3TDhYcG1GU01HSnFxMnltSVdQZ1hjMEh6amcyOE9IaTJvU0JWbnR2ZmRFaDhGdVpXOUtSeWVUalBFa1hORkFaVWtTVVJULUxhMUlpSl9aVFg0dGdzelpxYm50cTBubE9mQWNIRUUyeXpzR18?oc=5",
         "pubDate": "Tue, 18 Aug 2026 07:00:00 GMT",
-        "summary": "Bridgewater China Withstands Rout That Left Quants Reeling Bloomberg.com",
-        "source": "Bloomberg.com"
+        "summary": "Bridgewater China Withstands Rout That Left Quants Reeling Bloomberg",
+        "source": "Bloomberg"
       },
       {
         "title": "Bridgewater's flagship macro fund gains 8.1% in first half amid market volatility, sources say - Yahoo Finance",
@@ -41,8 +41,8 @@
     "blackrock": [
       {
         "title": "Weekly market commentary - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
         "summary": "Weekly market commentary BlackRock",
         "source": "BlackRock"
       },
@@ -66,6 +66,13 @@
         "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
         "summary": "BlackRock Says Markets Overprice Fed Hikes: Will Bitcoin Catch a Break? Yahoo Finance",
         "source": "Yahoo Finance"
+      },
+      {
+        "title": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation - Hedge Fund Alpha",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkZFVNUDJRUTNQRFNTcC1jMFBJNnlsdUVhS0NIM3VZNVVvZVNYT1JrX0c5V0ZiVnQ2S21teDVFZWE2cFdFdHdNMHdZZWJPVmZsdXo0S0tRdU40WE91WXdoRkRoMzFGYW5rMXFKbzdOZno1TjYxNlFjeEpfZw?oc=5",
+        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "summary": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation Hedge Fund Alpha",
+        "source": "Hedge Fund Alpha"
       }
     ],
     "goldman": [
@@ -195,10 +202,10 @@
         "source": "Funds Society"
       },
       {
-        "title": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3ZIMGF0RUppLTZSMkZ2c1dpbjZBR09LNmxRTEpmXzBmNWZpNkRZc3NkVlUzcUx0SlVSeGlOUDdNMEE0SmJkaGdzbDFlMnQ4d2gtZlRYNjR1azBxOGszcURyaENtYU5NLTZRLUYwTXNhSi15bEs4ZXo2WkVMQnVvYUxWaTJydFl5alhXWXVCaVhoN2o4YTEyTGVmV1RCal8zTzdVdE9SWXdNWmkwUWVR?oc=5",
-        "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
-        "summary": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields Bloomberg.com",
+        "title": "Pimco Touts Diversification Need as Yields Lure at 24-Year High - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMThHYTk2RjdPdkNTVTMyNWpBOUE1TTJ6QU4xUHU5LWR3OVZtWFpRTkRELVNwRG5hV3hOSXpnWHJnYjFIa25jWXZLT1N1cWxkd0V4X2dad1Q2MVJMY0ZwYnBGZ2F1NVFhYjlmSjhzVDY4bFhUUVRiOWNPUThkV1g4aTdtWW9kLW5qNEVna2ZidEo2RzZYd1BTeEZEbWlCM3llbzlJdE1mTlZib1A0VkhselZ5MVk?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+        "summary": "Pimco Touts Diversification Need as Yields Lure at 24-Year High Bloomberg.com",
         "source": "Bloomberg.com"
       },
       {
@@ -269,11 +276,18 @@
         "source": "Fortune"
       },
       {
-        "title": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers - Kitco",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQTJFcjN5d3BZRDljUWJMTFppazlDMFZhVGRDVXU4cmtSazhOYlVONEs0MEtkcEpZRHJmdGZqRkNIVWJkY1RxTTMyNkJvMlF2NEU5Tmh1U2VqeXZ0MS1BSlBjMGpJMzMtR0ZoZ2FqcUdQVy1zWmJhUjVGUWlWcW1VSk9pS1dpbkRYTXV0M205V0t3aVR0dldIQV9YMTZjMFZDSHNCT2ZQRExibExSaFhyb1F2T3Z5YWM?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-        "summary": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers Kitco",
+        "title": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXFYOUdxU0RFc0FPTC1IeThqd3hSUnF3alRLbVNacDgtaUdUYVZzeWxWZ196US1BcTh4emw5VGozdFV3cDBsVlZiQ21iRFpiXzFYc2EwZklqQm9COHlkSXEzTjZGUHYtTHVXTTdhcTVGX2lNV0ROUUR3Tmt1amxlNW5xZ1VuX2ZVb3l3YnJPeGNGdUFzbzVlaGFmbG9Ub1lmbTRDbXQtLXkweGxVVFJLN1h3MFdrblk?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 18:39:47 GMT",
+        "summary": "China extends gold-buying streak to 25 months as central bank demand remains strong Kitco",
         "source": "Kitco"
+      },
+      {
+        "title": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWlXZjNwd3lZSkZxNHE3Z0xRWlpObmVPcHJ4dnlSTVp2dXNYeU9jVDJ4RU8wRmlocFZVaFBBb0N3QzdhY0gtT2pldWZ5UkEybHJhcTB6cTJ2TEFROTM3ZHA1R0U2TUNrY2tLVm82TnllZW1IeFctb2w1OVZxWDRreV9QY2t3ajU1RXg2dkN0YWQxQQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "summary": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights World Gold Council",
+        "source": "World Gold Council"
       },
       {
         "title": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
@@ -281,13 +295,6 @@
         "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
         "summary": "China gold market update: Robust demand in October | Post by Ray Jia | Insights World Gold Council",
         "source": "World Gold Council"
-      },
-      {
-        "title": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXFYOUdxU0RFc0FPTC1IeThqd3hSUnF3alRLbVNacDgtaUdUYVZzeWxWZ196US1BcTh4emw5VGozdFV3cDBsVlZiQ21iRFpiXzFYc2EwZklqQm9COHlkSXEzTjZGUHYtTHVXTTdhcTVGX2lNV0ROUUR3Tmt1amxlNW5xZ1VuX2ZVb3l3YnJPeGNGdUFzbzVlaGFmbG9Ub1lmbTRDbXQtLXkweGxVVFJLN1h3MFdrblk?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 18:39:47 GMT",
-        "summary": "China extends gold-buying streak to 25 months as central bank demand remains strong Kitco",
-        "source": "Kitco"
       }
     ]
   },
