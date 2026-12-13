@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T14:14:38+00:00",
+  "fetched_at": "2026-12-13T07:24:30+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -54,6 +54,13 @@
         "source": "富途牛牛"
       },
       {
+        "title": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation - Hedge Fund Alpha",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkZFVNUDJRUTNQRFNTcC1jMFBJNnlsdUVhS0NIM3VZNVVvZVNYT1JrX0c5V0ZiVnQ2S21teDVFZWE2cFdFdHdNMHdZZWJPVmZsdXo0S0tRdU40WE91WXdoRkRoMzFGYW5rMXFKbzdOZno1TjYxNlFjeEpfZw?oc=5",
+        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "summary": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation Hedge Fund Alpha",
+        "source": "Hedge Fund Alpha"
+      },
+      {
         "title": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbUVhQXhrampGUmw0QWZhTldwMHZ4ZHlxbHlvbFVpNTl2aXJqbVN4X2FldzEwakIwLVA1YktFRnNrcXlZby1sSGVESFlwdXlmMmg4MUxrWl9RSUx2ZjVEZGRQakNqR1pKMWFuYnFXUFdMNDc4SVE?oc=5",
         "pubDate": "Thu, 03 Dec 2026 05:05:00 GMT",
@@ -66,13 +73,6 @@
         "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
         "summary": "BlackRock Says Markets Overprice Fed Hikes: Will Bitcoin Catch a Break? Yahoo Finance",
         "source": "Yahoo Finance"
-      },
-      {
-        "title": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation - Hedge Fund Alpha",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkZFVNUDJRUTNQRFNTcC1jMFBJNnlsdUVhS0NIM3VZNVVvZVNYT1JrX0c5V0ZiVnQ2S21teDVFZWE2cFdFdHdNMHdZZWJPVmZsdXo0S0tRdU40WE91WXdoRkRoMzFGYW5rMXFKbzdOZno1TjYxNlFjeEpfZw?oc=5",
-        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-        "summary": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation Hedge Fund Alpha",
-        "source": "Hedge Fund Alpha"
       }
     ],
     "goldman": [
@@ -98,17 +98,17 @@
         "source": "Goldman Sachs"
       },
       {
-        "title": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows - Goldman Sachs",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVncwVWdFNkk4NnRjbENhTDQwWDlIMklGS19CWVNmM3RwbC11M2l4amROS3IyVG1SbXJUQWZwbWp4OWZjVjh5TWlaaWFaUG9tQWRuZVZPUHZDcU5CaVRHMzhLUS1RYjdkNTdkVml2a2xOandyT25fTTVUZHJhWjVGWkw0djNPMlpicE4xaUp6N3dsN3ZJVHNZNHl0bFZSR1NLU1N2WlU4WlZFWExhZ3JxWg?oc=5",
-        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
-        "summary": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows Goldman Sachs",
-        "source": "Goldman Sachs"
-      },
-      {
         "title": "Global Sovereign Bond Issuance in 2027—Leveling Out - Goldman Sachs",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS2h0U2ZHRFkyVi1CLUlnRTVXVnNMcU9YSEJQOFQxQlZwRldxR0JNbUlsTlJVSmVaUzNrMENZRkRBYUQ2R3VSeVN0RU5fREhuMmFkaWdhWVkxSWppUThHMnRWdjNUVVY5bzBISXIyRUsxWHVPM2t3VmtjdmNUeU9PVl90TThJbm5taWJmbXZiblNnV0JFQTFuLXc5em5RWEhLUU9oSjN5bEtseXZtazQwc0hlMA?oc=5",
         "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
         "summary": "Global Sovereign Bond Issuance in 2027—Leveling Out Goldman Sachs",
+        "source": "Goldman Sachs"
+      },
+      {
+        "title": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows - Goldman Sachs",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVncwVWdFNkk4NnRjbENhTDQwWDlIMklGS19CWVNmM3RwbC11M2l4amROS3IyVG1SbXJUQWZwbWp4OWZjVjh5TWlaaWFaUG9tQWRuZVZPUHZDcU5CaVRHMzhLUS1RYjdkNTdkVml2a2xOandyT25fTTVUZHJhWjVGWkw0djNPMlpicE4xaUp6N3dsN3ZJVHNZNHl0bFZSR1NLU1N2WlU4WlZFWExhZ3JxWg?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "summary": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows Goldman Sachs",
         "source": "Goldman Sachs"
       }
     ],
@@ -121,11 +121,11 @@
         "source": "J.P. Morgan Private Bank"
       },
       {
-        "title": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0tnUzRabGFZNVJYWkNKZ0ljblY1Yzk2d2FvOFl3NVBUYVhtLVBsMFlleVltQ3h1dVZyTEhTR2ZiSzBOTUNGcndhNmUtbnBoUVlDZ1ppekp5N3lqYUVSSGt4MTV5RUVibk5idUdHaGtUVDgweTFrSjRXUUJzbWVhU0tLbnJaZl9BdEFpbmZBbmpHcUJ5T1FMZkc2ZlRkUjQyN0pGYUdBWWxzdw?oc=5",
+        "title": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUC1uRlFQWnRDcF9BMnlTZDQ0T0hBTEJkcjdCZVJXaEp3aEtlQzFzc2JaVGFZRXBhZGRpcURrTXYtUmFMMXg2SEtKOW9tQmNsYXR1N0ttNkNxZVZ2eEJkVWpIdzB2UVp2R25BUnN0a29lM0JfZjU0eVJ4aU1yeVl5LXRuX1V0THdqMXVneTd3WlpxZFNfMTNBVA?oc=5",
         "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
-        "summary": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? Yahoo Finance",
-        "source": "Yahoo Finance"
+        "summary": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? The Motley Fool",
+        "source": "The Motley Fool"
       },
       {
         "title": "Eye on the Market Outlook 2026: Smothering heights - Chase Bank",
@@ -142,11 +142,11 @@
         "source": "The Dark Side Of The Boom"
       },
       {
-        "title": "Eye On The Market Outlook 2024: Pillow Talk - J.P. Morgan",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa29QN0ZiZGtZblR4cWtybEhuck02cVUzanR4b2V4R0RUQ08wQldQaEhKamNLcXBZMTZvUHhFQWI1NVdIalpwek5xMmZlYTlmM2pzSmlaZVNCTWszUFN3cGJsazM4TElFMWZobFNvQWRlb3k4VTJwbmlmeTB5TVhYNmxSamhpVjVoVDlTdkxQdDA2RTA?oc=5",
-        "pubDate": "Mon, 01 Jan 2024 08:00:00 GMT",
-        "summary": "Eye On The Market Outlook 2024: Pillow Talk J.P. Morgan",
-        "source": "J.P. Morgan"
+        "title": "J.P. Morgan’s Michael Cembalest Finds ‘Warning Signs’ in Hedge Funds - Institutional Investor",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX2NRMUM4SzZ6SXB5MzJMeWdBTE9zdndYdXMxaEhOb1hlSURVdXFIZUxfWGp6SFJqbDA1TTRCek9LTFB5aGlVNW9oa0VwcG5UWVIzbzl3bmNRN0RKWUUzQ0RDamhtcnA0N0JpZWVac25IVnVacTN2Z3pmUkF1MmdISEdqbVRJZEFTYnlBNC10ZXJ6YTVWSDlkRm9QTmpkQUdTNF9DN0hyZTd1QQ?oc=5",
+        "pubDate": "Mon, 08 Dec 2025 08:00:00 GMT",
+        "summary": "J.P. Morgan’s Michael Cembalest Finds ‘Warning Signs’ in Hedge Funds Institutional Investor",
+        "source": "Institutional Investor"
       }
     ],
     "ms": [
@@ -202,25 +202,25 @@
         "source": "Funds Society"
       },
       {
-        "title": "Pimco Touts Diversification Need as Yields Lure at 24-Year High - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMThHYTk2RjdPdkNTVTMyNWpBOUE1TTJ6QU4xUHU5LWR3OVZtWFpRTkRELVNwRG5hV3hOSXpnWHJnYjFIa25jWXZLT1N1cWxkd0V4X2dad1Q2MVJMY0ZwYnBGZ2F1NVFhYjlmSjhzVDY4bFhUUVRiOWNPUThkV1g4aTdtWW9kLW5qNEVna2ZidEo2RzZYd1BTeEZEbWlCM3llbzlJdE1mTlZib1A0VkhselZ5MVk?oc=5",
-        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "summary": "Pimco Touts Diversification Need as Yields Lure at 24-Year High Bloomberg.com",
-        "source": "Bloomberg.com"
+        "title": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3ZIMGF0RUppLTZSMkZ2c1dpbjZBR09LNmxRTEpmXzBmNWZpNkRZc3NkVlUzcUx0SlVSeGlOUDdNMEE0SmJkaGdzbDFlMnQ4d2gtZlRYNjR1azBxOGszcURyaENtYU5NLTZRLUYwTXNhSi15bEs4ZXo2WkVMQnVvYUxWaTJydFl5alhXWXVCaVhoN2o4YTEyTGVmV1RCal8zTzdVdE9SWXdNWmkwUWVR?oc=5",
+        "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
+        "summary": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields Bloomberg",
+        "source": "Bloomberg"
       },
       {
-        "title": "Pimco CIO warns 10-year Treasury yield could reach 6% - report - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuMEpra3g3SUpIeTBWSzhLRWhXUDFZYXhCSUg0YW9zXzdZNzgxeGhMY2lORHVtbGloWnNGeGt1QTgzUEpmZDFFSk45ZV9pQjNrOTdNb05EUHR1U09wR3JtQjF2NXR1OFdOS3lmSXZMNUZySzRKZVdFdGFn?oc=5",
-        "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT",
-        "summary": "Pimco CIO warns 10-year Treasury yield could reach 6% - report Seeking Alpha",
+        "title": "PFL: Decent Income Fund From PIMCO With 14.5% Yield, But With Better Alternatives - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUkkxQVFjTjVUUG9xQjgwSlpNd1NLbjJTb2FkSm9nVGcySlRIa05ycnoxU1c0R3BoZ1JCWjdjZEI3RE5XUXZtaVItb0h2dnc2TlRHSVNfbTJDVFlmTE81VzBlMnJlRS1YTHhvTWJQY2t3UXMzRWpWczhkc2RPRFVsbmhMYVp0cmNvNmZEZV9KT3BsRzd4M0k4akJ5ZVlfSmQwclY2SllKal8weVg4akZUSVplUjdQTmpabUkzMl9waFdQM2tKR0E?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "summary": "PFL: Decent Income Fund From PIMCO With 14.5% Yield, But With Better Alternatives Seeking Alpha",
         "source": "Seeking Alpha"
       },
       {
-        "title": "PIMCO Sees AI-fueled resilience and a rare fixed income window for 2026 - Wealth Professional",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWhOTElxWkt1SGJUME83QjFGeWN1c1BQNVlYRUZXeFlfMk9zOXdLYjhjdXBuNXpNN1A4MUp2OVFoRjJ3eVBKUHlodkN5UHFYM2hlS3hHNkdRWFVwYVJGR1BmMk1PNmxSY0tjVjJMaHhEX2diNi1zVFRuZk5uVmRubGg5cnZzOFRXaVpQZzN1aFp6ZFM2N0hBYmlOdUNPbDFNN3Q2QURQYnFpaE1zTHVtWWt0eFFKUDl0QzBFMUtkaEFReWQ1RW9VWnB6Yw?oc=5",
-        "pubDate": "Wed, 14 Jan 2026 08:00:00 GMT",
-        "summary": "PIMCO Sees AI-fueled resilience and a rare fixed income window for 2026 Wealth Professional",
-        "source": "Wealth Professional"
+        "title": "Fed preview: Experts see a pause today, not the end of hikes - RankiaPro",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpaVhUU0t6SEtySkoycEg0UjFndlRlQjZidVpkQ0l6UmxMRHp0UEt2YndpY2ZMNnBlNDBFLVlBLTQxSFJ2NjdQVUlsWU9ha1ZXSlhpVnZ0alJMSFI3YUJzX1RMTTVzaUNmV0pKNTJFNldhLUJzcGc?oc=5",
+        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "summary": "Fed preview: Experts see a pause today, not the end of hikes RankiaPro",
+        "source": "RankiaPro"
       }
     ],
     "fed": [
@@ -290,11 +290,11 @@
         "source": "World Gold Council"
       },
       {
-        "title": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX01TX2R4cG4wLTNVNTBJcWI5UWdhTDdXRi12cVA5N2NoZHJFbkpmZ3d0Smx2WHdMVHozR2NTQUwwYkRLVjVpdVZrZ1NQQ0VlRzNTSm5GX2hCeGhBRlE5eVJCS2xEcTl2dC1GQXZJZlNUbHJxZ09BVkh1bWlUZ05PNndSN2dWLXZUQjNFLUZTRXFtYmktWnpnWl9n?oc=5",
-        "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "summary": "China gold market update: Robust demand in October | Post by Ray Jia | Insights World Gold Council",
-        "source": "World Gold Council"
+        "title": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers - Kitco",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQTJFcjN5d3BZRDljUWJMTFppazlDMFZhVGRDVXU4cmtSazhOYlVONEs0MEtkcEpZRHJmdGZqRkNIVWJkY1RxTTMyNkJvMlF2NEU5Tmh1U2VqeXZ0MS1BSlBjMGpJMzMtR0ZoZ2FqcUdQVy1zWmJhUjVGUWlWcW1VSk9pS1dpbkRYTXV0M205V0t3aVR0dldIQV9YMTZjMFZDSHNCT2ZQRExibExSaFhyb1F2T3Z5YWM?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "summary": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers Kitco",
+        "source": "Kitco"
       }
     ]
   },
