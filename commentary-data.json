@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T14:00:50+00:00",
+  "fetched_at": "2026-12-15T11:25:35+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -8,13 +8,6 @@
         "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
         "summary": "Bridgewater's flagship macro fund posts double-digit gains this year, sources say Reuters",
         "source": "Reuters"
-      },
-      {
-        "title": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU0xCMTNkV0ZhT1VxSVlEaWlWNzdfMjdTQUpHclczNm1wdWNyc1Z1ZWNGSVcwYWQ2ZThVU1pWaktEU21iNHhzeHZtcm42OW9VTHRFczZMTjhxYnJoT05XN2N3MEdDcHlUZktyRFQxa3Y3Y3JPbUtHYVd0di1kRnJOb0V2Z044bzYyOFNWLTR2dWoyeFF0bC1wbTNEbmVUYzFsaUNNaHZJMHUxWHlYX09WNTJsTnFsMmNack9FaUx6M2lfZXpYRmxkbG1sRXRvNkdySlRWa0NORi1sSXQ1Y0FRNDhZZHNsMVJwNGk5dFU2a21NVm1IUmJiSWRSNA?oc=5",
-        "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
-        "summary": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them 24/7 Wall St.",
-        "source": "24/7 Wall St."
       },
       {
         "title": "Atlantic Council Names Eka Zhao and Yusuf Jailani 2026-27 Millennium Fellows - Bridgewater Associates",
@@ -31,11 +24,18 @@
         "source": "Bloomberg"
       },
       {
-        "title": "Bridgewater’s Pure Alpha up 18.4% YTD as macro strategy rebounds - Hedgeweek",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2YzU1NXNzVmVW5rekJKRDdmX1RodmdNdzNJVnY5QnhLUEk5QkxzSWdOd1NSc2cwUkdlUENJNjIzQmFPT3JaQ1BQTU1oZWpyamQ2UWZBNUQ2eEVVZDRkb0tsSEJUM3hLVEhLblZYXzFVYkFONDdjdzVXZzRjdDhrR1NSQ2lzYy1pZHBDOTVvWHZtZWc?oc=5",
-        "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-        "summary": "Bridgewater’s Pure Alpha up 18.4% YTD as macro strategy rebounds Hedgeweek",
-        "source": "Hedgeweek"
+        "title": "Bridgewater's flagship macro fund gains 8.1% in first half amid market volatility, sources say - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0xMZkgxVDVNNXdrZEZGNnJHNG5tNDI3NGEteUJhN0tjWTJKM2VJT3dFQTN0QkRTejhQR1dNMGNMOC1LNlpjMDUxWnJJa2VrdlE0RlAwZlpERGdDV2ZibmJpMGtVM2xWdURKcU82QTVuMHBWcW43S0dsMFQ4Y0J6ZzA4NEdiR0Mta09FaWozYlhyTXhIYlhxQk5Nckg4eE1Lc2tqdURB?oc=5",
+        "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "summary": "Bridgewater's flagship macro fund gains 8.1% in first half amid market volatility, sources say Yahoo Finance",
+        "source": "Yahoo Finance"
+      },
+      {
+        "title": "Bridgewater and Global Citizen Launch 2026 Forecasting the Future Challenge - Global Citizen",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGR4eUVjQmFBWVhCZUhTcWhVTEU5VVY4WlRDMjNuSVAtbDdfemFPNmNiNU5zdnRIN2xleFlfREZTM1RKdVBQRWhpY0FjMXlYQ1FlbGNtTkdxVk9KMjduc0E0RE9XaFFCdUdyRTdndmFvSnpyWTlxMVZlZnJNMEVXRWVxdWJ3MVBVQmlDaDZBeFZlY0s4V0E?oc=5",
+        "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "summary": "Bridgewater and Global Citizen Launch 2026 Forecasting the Future Challenge Global Citizen",
+        "source": "Global Citizen"
       }
     ],
     "blackrock": [
@@ -44,6 +44,13 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbENTeHZQckVxdzhUX1hiS2tJQk5oSFY0bXBkMmo0RU42NHhpcWV3dUY4M0M4cDhXM2s3UVJTX3BkWTF2ZERidGVleW5MODZ6bzVZdGMyMTFZNDRuRVJPaXcwNmpCWFhUTzRRRUdfSy1zeC1DNktDV3NNQVl0VGRZckR1V0hpZzN4UnN5MHlBV3lyd3dpdXI4?oc=5",
         "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
         "summary": "Weekly market commentary BlackRock",
+        "source": "BlackRock"
+      },
+      {
+        "title": "Fall Macro Outlook: Supply in Capital Markets 101 - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQmxXZVMyYVN2TzhDSFJac1JDa1U1eC1HR0Y3Y3RTU0VEZ2wwNUlWOGJseGNxN3BnOUpzYk4tbUZ6N0oyd3ZOOTFDdWt1aVdlcThnV1B2YXVXdnBjQ1BRa1o5T0xXUFV4NVhzbGdzbTA4c2x0ZkxTYS1ramVqMDdtMDBvVQ?oc=5",
+        "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
+        "summary": "Fall Macro Outlook: Supply in Capital Markets 101 BlackRock",
         "source": "BlackRock"
       },
       {
@@ -77,6 +84,13 @@
         "source": "Goldman Sachs"
       },
       {
+        "title": "Weekly Market Monitor - Goldman Sachs Asset Management",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54YmRzTi1fZTZwVmVxZGp3OHdNZ0t0RldQU2hyZUdCMmlFbnJ1amZhWmZPREg0bnRwSmJUMDVRd2hiLURzanlBSXJCN2hkM25lLVI5bkNPR0x0NlFLWk52Wk15dkZ5ZXV0MURHV2JacU1LQ1NBai1FeG5KZw?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+        "summary": "Weekly Market Monitor Goldman Sachs Asset Management",
+        "source": "Goldman Sachs Asset Management"
+      },
+      {
         "title": "US Market Pulse: 10 for 2027 - Goldman Sachs Asset Management",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KMEdjQUdsUmJtNWdoa0ZPYnZkYVJnOXJRa0RqM0xuT0lWZkZ4NlpVcC1aeGU3NjY0RmpZYmh4am1OelZGcHFnYVFIcmRLTXFBZV9YZ28wNHNHUWJKNXBPZ01MMmQxOHRuVmtydnhNWQ?oc=5",
         "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
@@ -84,24 +98,17 @@
         "source": "Goldman Sachs Asset Management"
       },
       {
-        "title": "The Global Economy Is Forecast to Grow 2.8% in 2027 as Oil Prices Decline - Goldman Sachs",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaVN6c05ZMXB0aDFpXzBnazNkc29iejZSdmY4ZGxDYUx1bUFjUlNPVm1sRkljdUlDZnBkUnJVbFVPZU1JMkhid2xRWk1HWXlyV3ZVejBnSm1KeUJyNUgtemRvRnJuUlpDdTlxWXdXNm1QZXFKMExlNVZDOXA1VlotTGNROV82OFE4ODU5aDlZNDhSSmc4YkxGRDhZRXZlWVNGWllDQU1DMUxlc1kwR0xtQzAzMS1OLUZvRm45SHZoQ0FMbmxTVFZ0R3JKVTVQQQ?oc=5",
-        "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
-        "summary": "The Global Economy Is Forecast to Grow 2.8% in 2027 as Oil Prices Decline Goldman Sachs",
-        "source": "Goldman Sachs"
-      },
-      {
-        "title": "Global Sovereign Bond Issuance in 2027—Leveling Out - Goldman Sachs",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS2h0U2ZHRFkyVi1CLUlnRTVXVnNMcU9YSEJQOFQxQlZwRldxR0JNbUlsTlJVSmVaUzNrMENZRkRBYUQ2R3VSeVN0RU5fREhuMmFkaWdhWVkxSWppUThHMnRWdjNUVVY5bzBISXIyRUsxWHVPM2t3VmtjdmNUeU9PVl90TThJbm5taWJmbXZiblNnV0JFQTFuLXc5em5RWEhLUU9oSjN5bEtseXZtazQwc0hlMA?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-        "summary": "Global Sovereign Bond Issuance in 2027—Leveling Out Goldman Sachs",
-        "source": "Goldman Sachs"
-      },
-      {
         "title": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows - Goldman Sachs",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVncwVWdFNkk4NnRjbENhTDQwWDlIMklGS19CWVNmM3RwbC11M2l4amROS3IyVG1SbXJUQWZwbWp4OWZjVjh5TWlaaWFaUG9tQWRuZVZPUHZDcU5CaVRHMzhLUS1RYjdkNTdkVml2a2xOandyT25fTTVUZHJhWjVGWkw0djNPMlpicE4xaUp6N3dsN3ZJVHNZNHl0bFZSR1NLU1N2WlU4WlZFWExhZ3JxWg?oc=5",
         "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
         "summary": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows Goldman Sachs",
+        "source": "Goldman Sachs"
+      },
+      {
+        "title": "Macro Outlook 2026: Sturdy Growth, Stagnant Jobs, Stable Prices - Goldman Sachs",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMk9XMVNsVGFuUWYwcDduTnlUaktiRkRBbW5kekRwRFNjdEptVElSbUpwUFJSX3QwLThmVWk3ZDVkVld1dmtxN2tINGZndmpOTW5UV2NpWXVyNWxPdkJ3R1NUQVNuS0J6LWF1RThBWXJtNktRMHA2bkF0OUc1RmFydXBseFBPRW4wSzlNUkZpOUdxcDZvSTBNSnRqMlVURWRuVW9ma3V2VGgwdW1RY2VYSDdyRlZDRDZOZEdJcGln?oc=5",
+        "pubDate": "Mon, 22 Dec 2025 08:00:00 GMT",
+        "summary": "Macro Outlook 2026: Sturdy Growth, Stagnant Jobs, Stable Prices Goldman Sachs",
         "source": "Goldman Sachs"
       }
     ],
@@ -121,40 +128,33 @@
         "source": "The Motley Fool"
       },
       {
+        "title": "JPMorgan's Cembalest Says the AI Boom Has Flipped to Borrowed Money — and 2027 Returns Will Halve - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1Mkh0S0RRNmxNT19Ja1JyQkp4TDczN0FUQXN4YkNBcWFTUElRNVBIRnFwSnZxUjZtSF9MSThCMVpBYy0wM2phTXM2TkZKaXoxSjRHUFRUNXZSalk?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "summary": "JPMorgan's Cembalest Says the AI Boom Has Flipped to Borrowed Money — and 2027 Returns Will Halve BigGo Finance",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0tnUzRabGFZNVJYWkNKZ0ljblY1Yzk2d2FvOFl3NVBUYVhtLVBsMFlleVltQ3h1dVZyTEhTR2ZiSzBOTUNGcndhNmUtbnBoUVlDZ1ppekp5N3lqYUVSSGt4MTV5RUVibk5idUdHaGtUVDgweTFrSjRXUUJzbWVhU0tLbnJaZl9BdEFpbmZBbmpHcUJ5T1FMZkc2ZlRkUjQyN0pGYUdBWWxzdw?oc=5",
+        "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
+        "summary": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? Yahoo Finance",
+        "source": "Yahoo Finance"
+      },
+      {
         "title": "Eye on the Market Outlook 2026: Smothering heights - Chase Bank",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc04yU1lBSXl0dHNodGpyMHVJN19wSzd3WDc1c2lUZHBkTEtJOGIzUzBXTWw0eW9tZk52aW1OZVJ2aVRhcnlEQVYyNjVuNFc0cUJFNU13Rk9OSVBLQWpGR2lCVmVnRjZqOExLZzh2aDRmLUJEU1hlZklfTDhoYVhIUjBlQThsNy1xQlRERWRUZ18yZTNsZFdtbnY1cE1sZ0h6aEZNM3gyTzRMeVpaN2NRRkNwaUozbjhwYUpWQkRBSQ?oc=5",
         "pubDate": "Thu, 01 Jan 2026 08:00:00 GMT",
         "summary": "Eye on the Market Outlook 2026: Smothering heights Chase Bank",
         "source": "Chase Bank"
-      },
-      {
-        "title": "As ‘Sell America’ Runs Out of Road, JPMorgan’s Cembalest Maps Washington’s Grip on Markets at 250 - The Dark Side Of The Boom",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNVlxalh3MzdsNTBDb3VVaE9PVlRySXhsbnNEOExtUWY5Yms1ZE5wemNBbEdoUlM5ak85SXl3NDJqWUlLYkNnZUJnYWxyLW84dy1wWXdzZnBwVXh0RlZBZXFxWk0tbnU4WUpzRWllUEZkZ2FPWTlmRmp3MGtha3dIc1dn?oc=5",
-        "pubDate": "Sun, 28 Jun 2026 07:00:00 GMT",
-        "summary": "As ‘Sell America’ Runs Out of Road, JPMorgan’s Cembalest Maps Washington’s Grip on Markets at 250 The Dark Side Of The Boom",
-        "source": "The Dark Side Of The Boom"
-      },
-      {
-        "title": "J.P. Morgan’s Michael Cembalest Finds ‘Warning Signs’ in Hedge Funds - Institutional Investor",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX2NRMUM4SzZ6SXB5MzJMeWdBTE9zdndYdXMxaEhOb1hlSURVdXFIZUxfWGp6SFJqbDA1TTRCek9LTFB5aGlVNW9oa0VwcG5UWVIzbzl3bmNRN0RKWUUzQ0RDamhtcnA0N0JpZWVac25IVnVacTN2Z3pmUkF1MmdISEdqbVRJZEFTYnlBNC10ZXJ6YTVWSDlkRm9QTmpkQUdTNF9DN0hyZTd1QQ?oc=5",
-        "pubDate": "Mon, 08 Dec 2025 08:00:00 GMT",
-        "summary": "J.P. Morgan’s Michael Cembalest Finds ‘Warning Signs’ in Hedge Funds Institutional Investor",
-        "source": "Institutional Investor"
       }
     ],
     "ms": [
       {
         "title": "Real Estate 2026 Outlook - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1dYQVV4LUVjRGo2V1R6UU1hUEZuUFo2c1p3VEVVVS1rVGZfcnFLbk5qcDVOSjlybzhPVUNJNTRYblFRNkFWelo4NHNfMmdHRms3cHFqbHF1NjRCdWFCUXRoMS1OTDVqSVV6SWIyRGFGNEdhVS14MzlHaXJQOXlsTVAtUEM1azdRQkJhREZVOU4tSHpBdUd3MV9hSVp3QjZBN3M4Zm5SMA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmRaRTRadHlVMW5wMnJKVGxILVV1c0dnNmxSc1M5UjJ2aXp2VUQ4VmRtZ0xESG9ldmhMMmRaVjNhTkVNS3JPblZ3RHdPNGJxTHY0RDVVUEZaZFVFYkZ3enM2eTlDZFgxbm9RTC1RYkRVZDFwRHd1ZENBb0hFQ0ZEeUlvM0VZVFUzZl80Ulo5VmpzNEo2ZzlnbmhlbWVaS1NDbl9ZUmNfTGxrZzJLamc?oc=5",
         "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT",
         "summary": "Real Estate 2026 Outlook Morgan Stanley",
-        "source": "Morgan Stanley"
-      },
-      {
-        "title": "Markets in 2027: Stocks Take the Lead - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTE2UjRDRTBqRElBclJqUE1jaHJLcERZcjRJZE5qeC1OSGFtVDI1bXM4VHVESlMxbVJWMzFXRUkzM0VHb0kxZEJ0V3k0ZkhjeDdlUFNuTm1RWUM0NXpHLTdSU1AxTXBybC1mRHZrQ1RJQjF2aE1JdXF4TTlGcGpfSjR0STROQzdhWVU0ZQ?oc=5",
-        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-        "summary": "Markets in 2027: Stocks Take the Lead Morgan Stanley",
         "source": "Morgan Stanley"
       },
       {
@@ -165,17 +165,24 @@
         "source": "Morgan Stanley"
       },
       {
+        "title": "Morgan Stanley resets S&P 500 target for 2027 as tech stocks slide - TheStreet",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTJ5QU9Uczh0b1NwQlN2bmRGa2d1OWtNN1czcXJnUk5zMmVEYTAyanZRVjRHbjV2Qzg5R1pxNDltU2t5WTJiZ3kyUFU5NG50M1pVczVJT2JtdzY1V3RhMjRrdC1obk1PWFFjSlVxM1cxOEpTY3hjU3daMDhuTlYta05ZaVFfVVlvT1E?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "summary": "Morgan Stanley resets S&P 500 target for 2027 as tech stocks slide TheStreet",
+        "source": "TheStreet"
+      },
+      {
+        "title": "China stocks could slide 15% before bottom, Morgan Stanley says - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDZTdjhVTDhkOEJ3c0RJdkVNYWprVmFqcG9FSkIzUDJNUlNjdXRZYzBzMlF0Y0lJb283VjNRNk9QcUtKX0tHQnRnODhBMnlIMWpGdlBCcnFlYlpSZ0VUZ0hPT1ZfSGVrRFVpYURxX2F3MzdDejlYbmdFTElvM1A5QkJWZFM4UnRNeE52VFVlUkNJcWpRS2dzcFRzVE9RRFV1enZVWUtVdTIwc21sTVJYMjRhMGgtY0xEa2JKclYydDZiVEt30gHEAUFVX3lxTFBoU2QyOHN0TFRMS2RsSy1OUVpqbm5qa3NCNUVUNmJ5MHl1OGhCdTdONWVjQWZsdFdvZ1hRLTBSZ3BQZkhpandOOU9wN1lEV2xhdUJmMTluRmg2by1MMk1WenI4UTVhd1hxTTRLMHpSbEVpbFF3bm1COFV2cTJZZG1lbzhhLTcxQU16WE13OE9xa0lBRFhnbTZhNkFJUXNFaU9ialpBUUhXWEwyUWFQWDkyVWpQbUVjMm05WVZaQVB6UGFtVko?oc=5",
+        "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
+        "summary": "China stocks could slide 15% before bottom, Morgan Stanley says South China Morning Post",
+        "source": "South China Morning Post"
+      },
+      {
         "title": "Where Macro Meets Micro: Investing Through Structural Change - Morgan Stanley",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQW5SMGNkaVpvNHNmRlUzYmMwM1RJdXhOTVdLTnB2T0w1U21HRzNXMHVURmpSTmhxVTdETWVMT3Z1Nkl3bEk2Y0UxQ3BqV3JmUWpDLS14c3QtOVlPUVlhOWhlM3hqUUd4NlRfVlVlcGE5NGVXWTJTVXhYNnEwRF9OYy1td2h1UzFNdUpTaUNZbms0NURrcTZOWXhmMm9tTkk?oc=5",
         "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
         "summary": "Where Macro Meets Micro: Investing Through Structural Change Morgan Stanley",
-        "source": "Morgan Stanley"
-      },
-      {
-        "title": "Midyear Economic Outlook: AI Drives Resilient Growth - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUVxdWIzZnIzVHI1MXQyQWs4T1ItVkhqTU5aNVJmaFdiX1dzRF94Y2tORG8xcWt6S3FITVRzMDhRcDRPQVh6YnZXd2thdjZ3S3RCTlpWYXpvZXZJaDc4XzlQTll4T2QyNmlWc0U3NzBLUFMwbWp6SER4SDVGZU1BQ1Nicw?oc=5",
-        "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
-        "summary": "Midyear Economic Outlook: AI Drives Resilient Growth Morgan Stanley",
         "source": "Morgan Stanley"
       }
     ],
@@ -255,6 +262,13 @@
     ],
     "wgc": [
       {
+        "title": "In rare move, Australia's central bank pares gold reserves as others buy - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 03:08:59 GMT",
+        "summary": "In rare move, Australia's central bank pares gold reserves as others buy Reuters",
+        "source": "Reuters"
+      },
+      {
         "title": "Macro will drive gold prices in 2027, but central banks, China and India will play their part – World Gold Council - Kitco",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkVCVFJDV2xJNU04VU5TU1lkVktDaFRsT1E1dlVSc2ZWbWN1Z3gtREFBZFVmdGVyUjBFM2lxQUxyUktDcGZROS02QlpLY0pZV21oR0xsSTJCSHliOXpHa3hpOHI3bG1ucURuVnhCbWlsRjI5TlVvUTA5Q2s5dkJVa2xOVV93Mk5VU3JTQTkxclcyck1sS0U4Yk9xaERyTGEtb0t2VS13NUdSa1V0eFl3VldtSFZRSnhrWHRR?oc=5",
         "pubDate": "Thu, 10 Dec 2026 18:48:28 GMT",
@@ -262,10 +276,10 @@
         "source": "Kitco"
       },
       {
-        "title": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXFYOUdxU0RFc0FPTC1IeThqd3hSUnF3alRLbVNacDgtaUdUYVZzeWxWZ196US1BcTh4emw5VGozdFV3cDBsVlZiQ21iRFpiXzFYc2EwZklqQm9COHlkSXEzTjZGUHYtTHVXTTdhcTVGX2lNV0ROUUR3Tmt1amxlNW5xZ1VuX2ZVb3l3YnJPeGNGdUFzbzVlaGFmbG9Ub1lmbTRDbXQtLXkweGxVVFJLN1h3MFdrblk?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 18:39:47 GMT",
-        "summary": "China extends gold-buying streak to 25 months as central bank demand remains strong Kitco",
+        "title": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers - Kitco",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQTJFcjN5d3BZRDljUWJMTFppazlDMFZhVGRDVXU4cmtSazhOYlVONEs0MEtkcEpZRHJmdGZqRkNIVWJkY1RxTTMyNkJvMlF2NEU5Tmh1U2VqeXZ0MS1BSlBjMGpJMzMtR0ZoZ2FqcUdQVy1zWmJhUjVGUWlWcW1VSk9pS1dpbkRYTXV0M205V0t3aVR0dldIQV9YMTZjMFZDSHNCT2ZQRExibExSaFhyb1F2T3Z5YWM?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "summary": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers Kitco",
         "source": "Kitco"
       },
       {
@@ -274,13 +288,6 @@
         "pubDate": "Sat, 12 Dec 2026 10:15:02 GMT",
         "summary": "China Boosts Gold Reserves: The Growing Role of Central Banks FX News Group",
         "source": "FX News Group"
-      },
-      {
-        "title": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWlXZjNwd3lZSkZxNHE3Z0xRWlpObmVPcHJ4dnlSTVp2dXNYeU9jVDJ4RU8wRmlocFZVaFBBb0N3QzdhY0gtT2pldWZ5UkEybHJhcTB6cTJ2TEFROTM3ZHA1R0U2TUNrY2tLVm82TnllZW1IeFctb2w1OVZxWDRreV9QY2t3ajU1RXg2dkN0YWQxQQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-        "summary": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights World Gold Council",
-        "source": "World Gold Council"
       },
       {
         "title": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
