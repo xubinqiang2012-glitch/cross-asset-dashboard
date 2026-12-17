@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T00:03:05+00:00",
+  "fetched_at": "2026-12-17T05:50:08+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -47,13 +47,6 @@
         "source": "BlackRock"
       },
       {
-        "title": "Videos - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHBBdm5LR1VrX1F0cXFPS0JQLXBHUTRIYUdRRGJjVkNabVBEM1VkT0hKcUVIWG1RN09WUkIxSGFzMnZiZUVVd0JTNU9qMUN4Y1VLSkhUeDlRdlFaZk5QUmlPY2xCanNoOWJCSmxZTzJjX1FnQ0VYbFl4cXBLejBiZkE5LVl5UFU3LUE?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-        "summary": "Videos BlackRock",
-        "source": "BlackRock"
-      },
-      {
         "title": "BlackRock Institute's Latest Global Investment Outlook: The Macro Landscape Is Evolving, and Three Major Investment Themes Are Emerging - 富途牛牛",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDdmdExQbmZSdnZiTm12X1JSUU1VWk1Ca3I3QjM2bTZFX194c0J5c3pHOC04RFhrTVh4ZDNKeXJUZ0JhbDZzVlhPSTZtbTFfSFJmdFBxSVo0Mm9DTTFEZ3lCTlNLRjdDOW41R2pTZE5zSWtRLVlsSlZFcksyQmdUTU1xY2FnNDhBeWFPcDdOOGxNRDRlckkzZE52Ty1Oc1IzMHlxMkhnX2hXZFhiMDVnUWJVN1JaZHFM?oc=5",
         "pubDate": "Thu, 03 Dec 2026 03:36:13 GMT",
@@ -61,18 +54,25 @@
         "source": "富途牛牛"
       },
       {
+        "title": "Videos - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHBBdm5LR1VrX1F0cXFPS0JQLXBHUTRIYUdRRGJjVkNabVBEM1VkT0hKcUVIWG1RN09WUkIxSGFzMnZiZUVVd0JTNU9qMUN4Y1VLSkhUeDlRdlFaZk5QUmlPY2xCanNoOWJCSmxZTzJjX1FnQ0VYbFl4cXBLejBiZkE5LVl5UFU3LUE?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+        "summary": "Videos BlackRock",
+        "source": "BlackRock"
+      },
+      {
+        "title": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation - Hedge Fund Alpha",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkZFVNUDJRUTNQRFNTcC1jMFBJNnlsdUVhS0NIM3VZNVVvZVNYT1JrX0c5V0ZiVnQ2S21teDVFZWE2cFdFdHdNMHdZZWJPVmZsdXo0S0tRdU40WE91WXdoRkRoMzFGYW5rMXFKbzdOZno1TjYxNlFjeEpfZw?oc=5",
+        "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "summary": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation Hedge Fund Alpha",
+        "source": "Hedge Fund Alpha"
+      },
+      {
         "title": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbUVhQXhrampGUmw0QWZhTldwMHZ4ZHlxbHlvbFVpNTl2aXJqbVN4X2FldzEwakIwLVA1YktFRnNrcXlZby1sSGVESFlwdXlmMmg4MUxrWl9RSUx2ZjVEZGRQakNqR1pKMWFuYnFXUFdMNDc4SVE?oc=5",
         "pubDate": "Thu, 03 Dec 2026 05:05:00 GMT",
         "summary": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine BigGo Finance",
         "source": "BigGo Finance"
-      },
-      {
-        "title": "BlackRock Says Markets Overprice Fed Hikes: Will Bitcoin Catch a Break? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHVCSGt4cjhnQVNXUEZIQ3N6X2J2YVJ3NkRmRzQyZmgxd0pidWpzdmlMU0hKUDFXU1EyaFRfNGFtNWEtNHJraURIaVgtXzJmZ3FsbUh0Y2JWYXpCdHQ3MWR2Qkwxdk1xcThLcTUyQVh2M3VEUHoyWFZhNGpIMndPWDJ6SlBIRjlrSFowazdKdVdkeUFJeVJHc1hyUWxHd2JRWG1z?oc=5",
-        "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-        "summary": "BlackRock Says Markets Overprice Fed Hikes: Will Bitcoin Catch a Break? Yahoo Finance",
-        "source": "Yahoo Finance"
       }
     ],
     "goldman": [
@@ -84,17 +84,17 @@
         "source": "Goldman Sachs"
       },
       {
-        "title": "Weekly Market Monitor - Goldman Sachs Asset Management",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54YmRzTi1fZTZwVmVxZGp3OHdNZ0t0RldQU2hyZUdCMmlFbnJ1amZhWmZPREg0bnRwSmJUMDVRd2hiLURzanlBSXJCN2hkM25lLVI5bkNPR0x0NlFLWk52Wk15dkZ5ZXV0MURHV2JacU1LQ1NBai1FeG5KZw?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-        "summary": "Weekly Market Monitor Goldman Sachs Asset Management",
-        "source": "Goldman Sachs Asset Management"
-      },
-      {
         "title": "US Market Pulse: 10 for 2027 - Goldman Sachs Asset Management",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KMEdjQUdsUmJtNWdoa0ZPYnZkYVJnOXJRa0RqM0xuT0lWZkZ4NlpVcC1aeGU3NjY0RmpZYmh4am1OelZGcHFnYVFIcmRLTXFBZV9YZ28wNHNHUWJKNXBPZ01MMmQxOHRuVmtydnhNWQ?oc=5",
         "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
         "summary": "US Market Pulse: 10 for 2027 Goldman Sachs Asset Management",
+        "source": "Goldman Sachs Asset Management"
+      },
+      {
+        "title": "Weekly Market Monitor - Goldman Sachs Asset Management",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54YmRzTi1fZTZwVmVxZGp3OHdNZ0t0RldQU2hyZUdCMmlFbnJ1amZhWmZPREg0bnRwSmJUMDVRd2hiLURzanlBSXJCN2hkM25lLVI5bkNPR0x0NlFLWk52Wk15dkZ5ZXV0MURHV2JacU1LQ1NBai1FeG5KZw?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+        "summary": "Weekly Market Monitor Goldman Sachs Asset Management",
         "source": "Goldman Sachs Asset Management"
       },
       {
@@ -151,13 +151,6 @@
     ],
     "ms": [
       {
-        "title": "Real Estate 2026 Outlook - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmRaRTRadHlVMW5wMnJKVGxILVV1c0dnNmxSc1M5UjJ2aXp2VUQ4VmRtZ0xESG9ldmhMMmRaVjNhTkVNS3JPblZ3RHdPNGJxTHY0RDVVUEZaZFVFYkZ3enM2eTlDZFgxbm9RTC1RYkRVZDFwRHd1ZENBb0hFQ0ZEeUlvM0VZVFUzZl80Ulo5VmpzNEo2ZzlnbmhlbWVaS1NDbl9ZUmNfTGxrZzJLamc?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT",
-        "summary": "Real Estate 2026 Outlook Morgan Stanley",
-        "source": "Morgan Stanley"
-      },
-      {
         "title": "AI Momentum Bolsters Global Markets - Morgan Stanley",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUhna3M4eVBPZkRlSHNuRl9MalhjWXJXN3M5QVNmVDJ1enhaZzdYOHg3WmlFNjdsMkxwNkhMakV6N3FEcUZyYkRER1ZSR2J5QVVuTHdWZzJ3SHJVWEJuUUw3SXNOZU5pSzVWdXREYTZ2WnlKUmdlMVpGMTdaTHFvRi1EUllqZw?oc=5",
         "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
@@ -183,6 +176,13 @@
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQW5SMGNkaVpvNHNmRlUzYmMwM1RJdXhOTVdLTnB2T0w1U21HRzNXMHVURmpSTmhxVTdETWVMT3Z1Nkl3bEk2Y0UxQ3BqV3JmUWpDLS14c3QtOVlPUVlhOWhlM3hqUUd4NlRfVlVlcGE5NGVXWTJTVXhYNnEwRF9OYy1td2h1UzFNdUpTaUNZbms0NURrcTZOWXhmMm9tTkk?oc=5",
         "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
         "summary": "Where Macro Meets Micro: Investing Through Structural Change Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
+      {
+        "title": "AI Booms Supports Economic Growth - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUVxdWIzZnIzVHI1MXQyQWs4T1ItVkhqTU5aNVJmaFdiX1dzRF94Y2tORG8xcWt6S3FITVRzMDhRcDRPQVh6YnZXd2thdjZ3S3RCTlpWYXpvZXZJaDc4XzlQTll4T2QyNmlWc0U3NzBLUFMwbWp6SER4SDVGZU1BQ1Nicw?oc=5",
+        "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
+        "summary": "AI Booms Supports Economic Growth Morgan Stanley",
         "source": "Morgan Stanley"
       }
     ],
@@ -290,11 +290,11 @@
         "source": "World Gold Council"
       },
       {
-        "title": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXFYOUdxU0RFc0FPTC1IeThqd3hSUnF3alRLbVNacDgtaUdUYVZzeWxWZ196US1BcTh4emw5VGozdFV3cDBsVlZiQ21iRFpiXzFYc2EwZklqQm9COHlkSXEzTjZGUHYtTHVXTTdhcTVGX2lNV0ROUUR3Tmt1amxlNW5xZ1VuX2ZVb3l3YnJPeGNGdUFzbzVlaGFmbG9Ub1lmbTRDbXQtLXkweGxVVFJLN1h3MFdrblk?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 18:39:47 GMT",
-        "summary": "China extends gold-buying streak to 25 months as central bank demand remains strong Kitco",
-        "source": "Kitco"
+        "title": "Gold Demand Trends: Q3 2026 - World Gold Council",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1dpTkVIeDJNeExyczdrWG5IVjFYZUtTdmNoNWdvVkIzcnVJT0V4RDZfOFc4YXc4bGs1N0hSWUNOTENBTmdFRVM1WWYxX0h5d2NrX3pEUkxBN0NKNmNLYmVrdjc0Wl93V2NCTG1jeGN2SWM1eWYyU0szUXBQYkQtdzNYZEhhMmI3MjBn?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "summary": "Gold Demand Trends: Q3 2026 World Gold Council",
+        "source": "World Gold Council"
       }
     ]
   },
