@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-16T17:14:03+00:00",
+  "fetched_at": "2026-12-17T00:03:07+00:00",
   "values": {
-    "real_yield": 2.78
+    "real_yield": 2.77
   },
   "source_dates": {
-    "real_yield": "2026-12-14"
+    "real_yield": "2026-12-15"
   },
   "errors": {
-    "gold": "<urlopen error timed out>",
-    "dxy": "<urlopen error timed out>"
+    "gold": "HTTP Error 404: Not Found",
+    "dxy": "HTTP Error 404: Not Found"
   }
 }
