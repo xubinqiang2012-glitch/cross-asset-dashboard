@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T05:19:55+00:00",
+  "fetched_at": "2026-12-18T12:42:44+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -8,6 +8,13 @@
         "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
         "summary": "Bridgewater's flagship macro fund posts double-digit gains this year, sources say Reuters",
         "source": "Reuters"
+      },
+      {
+        "title": "Bridgewater Associates: “AI-Driven Record Capital Expenditure...Winners and Losers Emerge Among Countries and Companies” [fn Market Watch] - 파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yMmVaQ1VWd0lHZldxWnZZSm9zSTM4MlVtVm9qZkpXWjVOSHAzOVhYZmxwTXZXSGRsRHAtcDdmNFZNQnRsYUNjbUUxM0JCRmhIUzVoUW1EOVg?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 05:50:29 GMT",
+        "summary": "Bridgewater Associates: “AI-Driven Record Capital Expenditure...Winners and Losers Emerge Among Countries and Companies” [fn Market Watch] 파이낸셜뉴스",
+        "source": "파이낸셜뉴스"
       },
       {
         "title": "Atlantic Council Names Eka Zhao and Yusuf Jailani 2026-27 Millennium Fellows - Bridgewater Associates",
@@ -29,13 +36,6 @@
         "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
         "summary": "Bridgewater's flagship macro fund gains 8.1% in first half amid market volatility, sources say Yahoo Finance",
         "source": "Yahoo Finance"
-      },
-      {
-        "title": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU0xCMTNkV0ZhT1VxSVlEaWlWNzdfMjdTQUpHclczNm1wdWNyc1Z1ZWNGSVcwYWQ2ZThVU1pWaktEU21iNHhzeHZtcm42OW9VTHRFczZMTjhxYnJoT05XN2N3MEdDcHlUZktyRFQxa3Y3Y3JPbUtHYVd0di1kRnJOb0V2Z044bzYyOFNWLTR2dWoyeFF0bC1wbTNEbmVUYzFsaUNNaHZJMHUxWHlYX09WNTJsTnFsMmNack9FaUx6M2lfZXpYRmxkbG1sRXRvNkdySlRWa0NORi1sSXQ1Y0FRNDhZZHNsMVJwNGk5dFU2a21NVm1IUmJiSWRSNA?oc=5",
-        "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
-        "summary": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them 24/7 Wall St.",
-        "source": "24/7 Wall St."
       }
     ],
     "blackrock": [
@@ -135,18 +135,18 @@
         "source": "BigGo Finance"
       },
       {
+        "title": "The real test for the artificial-intelligence buildout is what happens in 2028, analysts say - MarketWatch",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGZBcGxPaGptOGFleTZTbVo4SU5QMEJxWExVRy0tY2p0WVUtLUJLNmRjNnl3VHdNa19fcXBzNGo3NGdTbm5mMUEydkJEME1JZ1dycndTdDZ3VkJrd3lfU29nMjFUeklyS0ZMdExJV2dMR096NTFLZzZUSVU0TUVPQWVpNDNLdG1oaTNXS0RzRnkwSUU3d0VPb2pmQzZoUTRFY2dLR2hIbGlmRzZXcVhmSGlKSVFUSWNuU3kyQmFNZDJsMVF5anVzdHFCUkRBbjJh?oc=5",
+        "pubDate": "Thu, 05 Nov 2026 08:00:00 GMT",
+        "summary": "The real test for the artificial-intelligence buildout is what happens in 2028, analysts say MarketWatch",
+        "source": "MarketWatch"
+      },
+      {
         "title": "Eye on the Market Outlook 2026: Smothering heights - Chase Bank",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc04yU1lBSXl0dHNodGpyMHVJN19wSzd3WDc1c2lUZHBkTEtJOGIzUzBXTWw0eW9tZk52aW1OZVJ2aVRhcnlEQVYyNjVuNFc0cUJFNU13Rk9OSVBLQWpGR2lCVmVnRjZqOExLZzh2aDRmLUJEU1hlZklfTDhoYVhIUjBlQThsNy1xQlRERWRUZ18yZTNsZFdtbnY1cE1sZ0h6aEZNM3gyTzRMeVpaN2NRRkNwaUozbjhwYUpWQkRBSQ?oc=5",
         "pubDate": "Thu, 01 Jan 2026 08:00:00 GMT",
         "summary": "Eye on the Market Outlook 2026: Smothering heights Chase Bank",
         "source": "Chase Bank"
-      },
-      {
-        "title": "The Savings Expert: The AI Financial Meltdown Is Coming! | Michael Cembalest｜The Diary of a CEO - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RbWZpYUgyZ0FVaTMzOWZIdFlrV1RZWXpUdWI1d2xnTTZvRnVIX0JGNnZkUzljeTlyTFQxa2lZcFBDeVhvcjJ0VmpXNmZxOEFfc0JQZ2dCblJocUVaN1ZR?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:27:26 GMT",
-        "summary": "The Savings Expert: The AI Financial Meltdown Is Coming! | Michael Cembalest｜The Diary of a CEO BigGo Finance",
-        "source": "BigGo Finance"
       }
     ],
     "ms": [
@@ -188,13 +188,6 @@
     ],
     "pimco": [
       {
-        "title": "Watch Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm1udFRwVjl0eXNMS21oWUMzN2oydmYzMXVId2JzUlNYajB0S2J5X2w2YTlEQ1JDQ3JyTGt0S3Z2TmpoYmVRUzhzS1cxd1RFY0pLdTZHejhZcW9GNFRLTVgyOXlsZHpUWHpqR1pnRk9URnI3S1pOYkxyZmM3TndOLWYzOGVHN2VrXzhYWi0zUXc0Yy1fdjIzeGkyQ0EtSGlieEhxd2dDR0MxRWJCV0E?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 08:02:36 GMT",
-        "summary": "Watch Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight Bloomberg",
-        "source": "Bloomberg"
-      },
-      {
         "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A0d1BSOE13dnp1MTNTZ08yMnZlZ20zNDF0OXBMcDBKZXVwSUh2SU00VU1Ybm9xSTJyM1llbk10dHVOSEJDYURZc0pwbDdONG5fNHE2Ukh3eFRkNU5UeTJkaWN3ZjZVeFVFRG1nejZqT1IwT0pCaHA0c1VMY1hxOUp4NGlNcTItVVRJY1JVLUVUSjNRUEx5NFd0S0NkV0hTUXBhZWpiaw?oc=5",
         "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
@@ -221,6 +214,13 @@
         "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
         "summary": "PIMCO & Guggenheim Talk Fixed Income Opportunities for 2027 ETF Database",
         "source": "ETF Database"
+      },
+      {
+        "title": "Pimco Touts Diversification Need as Yields Lure at 24-Year High - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMThHYTk2RjdPdkNTVTMyNWpBOUE1TTJ6QU4xUHU5LWR3OVZtWFpRTkRELVNwRG5hV3hOSXpnWHJnYjFIa25jWXZLT1N1cWxkd0V4X2dad1Q2MVJMY0ZwYnBGZ2F1NVFhYjlmSjhzVDY4bFhUUVRiOWNPUThkV1g4aTdtWW9kLW5qNEVna2ZidEo2RzZYd1BTeEZEbWlCM3llbzlJdE1mTlZib1A0VkhselZ5MVk?oc=5",
+        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
+        "summary": "Pimco Touts Diversification Need as Yields Lure at 24-Year High Bloomberg.com",
+        "source": "Bloomberg.com"
       }
     ],
     "fed": [
@@ -262,18 +262,18 @@
     ],
     "wgc": [
       {
-        "title": "In rare move, Australia's central bank pares gold reserves as others buy - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 23:27:00 GMT",
-        "summary": "In rare move, Australia's central bank pares gold reserves as others buy Reuters",
-        "source": "Reuters"
-      },
-      {
         "title": "Australia Sells Nearly Half Its Gold Reserves In Strategic Shift - Forbes Middle East",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM3hYQVg3eHFJaHoxcGdpWTg5X2lIZHlzY1lyZlVueG9OMGhSSHIzZXRFQWQtcnp6eV84MFN0ZmM4cnhGMU1kU0haRHRGRUtBNnZWMTlHejJmZXlEYlp3N01wTk1YS0ktbi1CQ3lMX0RDekF4SEk1eGN2VFotWlZqXzJvR3M2ZHlNaTZBdGVMWkNGanh3c20tcVNhMXVOMmhIenNzZWlkdURCanhCaGhXaXZTUUtlMU9DbGNfY3pIM1h1ckpDSndScw?oc=5",
         "pubDate": "Tue, 15 Dec 2026 12:06:26 GMT",
         "summary": "Australia Sells Nearly Half Its Gold Reserves In Strategic Shift Forbes Middle East",
         "source": "Forbes Middle East"
+      },
+      {
+        "title": "In rare move, Australia's central bank pares gold reserves as others buy - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 23:27:00 GMT",
+        "summary": "In rare move, Australia's central bank pares gold reserves as others buy Reuters",
+        "source": "Reuters"
       },
       {
         "title": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
@@ -283,17 +283,17 @@
         "source": "Kitco"
       },
       {
+        "title": "China, Poland central banks lead gold purchases as some nations offload reserves - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2dnWDhSNTVOQm5ZandTcF9tRGY1eWtGeTdTTnlHVUZFMmVRd0V1c25Na1BjU3NVNGV1aWlya1NIYnc0Mm9adWJyX2l3QmEwcmRxTXJGa2szSjQ4NFRuRFl5RVUtOC0xM3lyNDVvdlBn0gHWAUFVX3lxTE9FZ3hpVGN6NUlYOFVLbW5DYWNDd0NZaF9jWThFVUljZ2U1cUtGS05JYTBPVGxHODJMX3V5RjdkT2p6NGlkWld4eFZpUGE0RmhyV1QzdVRQNVdCdnd5MHZWWXVsMVF3NmplaGZ6cG1ybi1Jd2ZYMkN4YnNTaTVTOFY1bnB3SlNabTJUMnlBZGVOemc5cGJ2d3RJSEJFY21iSm5XUXYzODcydlcyODRzLUhvdXZBSURaNVROOWNrNUZBYzdaTkVEdTI1WWNicll2MnFNeWJWWXc?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 01:00:09 GMT",
+        "summary": "China, Poland central banks lead gold purchases as some nations offload reserves South China Morning Post",
+        "source": "South China Morning Post"
+      },
+      {
         "title": "Gold Demand Trends: Q3 2026 - World Gold Council",
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1dpTkVIeDJNeExyczdrWG5IVjFYZUtTdmNoNWdvVkIzcnVJT0V4RDZfOFc4YXc4bGs1N0hSWUNOTENBTmdFRVM1WWYxX0h5d2NrX3pEUkxBN0NKNmNLYmVrdjc0Wl93V2NCTG1jeGN2SWM1eWYyU0szUXBQYkQtdzNYZEhhMmI3MjBn?oc=5",
         "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
         "summary": "Gold Demand Trends: Q3 2026 World Gold Council",
-        "source": "World Gold Council"
-      },
-      {
-        "title": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWlXZjNwd3lZSkZxNHE3Z0xRWlpObmVPcHJ4dnlSTVp2dXNYeU9jVDJ4RU8wRmlocFZVaFBBb0N3QzdhY0gtT2pldWZ5UkEybHJhcTB6cTJ2TEFROTM3ZHA1R0U2TUNrY2tLVm82TnllZW1IeFctb2w1OVZxWDRreV9QY2t3ajU1RXg2dkN0YWQxQQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-        "summary": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights World Gold Council",
         "source": "World Gold Council"
       }
     ]
