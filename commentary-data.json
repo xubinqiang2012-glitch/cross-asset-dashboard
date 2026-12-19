@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T04:35:00+00:00",
+  "fetched_at": "2026-12-19T11:42:57+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -31,11 +31,11 @@
         "source": "Yahoo Finance"
       },
       {
-        "title": "Bridgewater Associates: “AI-Driven Record Capital Expenditure...Winners and Losers Emerge Among Countries and Companies” [fn Market Watch] - 파이낸셜뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yMmVaQ1VWd0lHZldxWnZZSm9zSTM4MlVtVm9qZkpXWjVOSHAzOVhYZmxwTXZXSGRsRHAtcDdmNFZNQnRsYUNjbUUxM0JCRmhIUzVoUW1EOVg?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 05:50:29 GMT",
-        "summary": "Bridgewater Associates: “AI-Driven Record Capital Expenditure...Winners and Losers Emerge Among Countries and Companies” [fn Market Watch] 파이낸셜뉴스",
-        "source": "파이낸셜뉴스"
+        "title": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU0xCMTNkV0ZhT1VxSVlEaWlWNzdfMjdTQUpHclczNm1wdWNyc1Z1ZWNGSVcwYWQ2ZThVU1pWaktEU21iNHhzeHZtcm42OW9VTHRFczZMTjhxYnJoT05XN2N3MEdDcHlUZktyRFQxa3Y3Y3JPbUtHYVd0di1kRnJOb0V2Z044bzYyOFNWLTR2dWoyeFF0bC1wbTNEbmVUYzFsaUNNaHZJMHUxWHlYX09WNTJsTnFsMmNack9FaUx6M2lfZXpYRmxkbG1sRXRvNkdySlRWa0NORi1sSXQ1Y0FRNDhZZHNsMVJwNGk5dFU2a21NVm1IUmJiSWRSNA?oc=5",
+        "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
+        "summary": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them 24/7 Wall St.",
+        "source": "24/7 Wall St."
       }
     ],
     "blackrock": [
@@ -121,18 +121,18 @@
         "source": "J.P. Morgan Private Bank"
       },
       {
-        "title": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUC1uRlFQWnRDcF9BMnlTZDQ0T0hBTEJkcjdCZVJXaEp3aEtlQzFzc2JaVGFZRXBhZGRpcURrTXYtUmFMMXg2SEtKOW9tQmNsYXR1N0ttNkNxZVZ2eEJkVWpIdzB2UVp2R25BUnN0a29lM0JfZjU0eVJ4aU1yeVl5LXRuX1V0THdqMXVneTd3WlpxZFNfMTNBVA?oc=5",
-        "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
-        "summary": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? The Motley Fool",
-        "source": "The Motley Fool"
-      },
-      {
         "title": "JPMorgan's Cembalest Says the AI Boom Has Flipped to Borrowed Money — and 2027 Returns Will Halve - BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1Mkh0S0RRNmxNT19Ja1JyQkp4TDczN0FUQXN4YkNBcWFTUElRNVBIRnFwSnZxUjZtSF9MSThCMVpBYy0wM2phTXM2TkZKaXoxSjRHUFRUNXZSalk?oc=5",
         "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
         "summary": "JPMorgan's Cembalest Says the AI Boom Has Flipped to Borrowed Money — and 2027 Returns Will Halve BigGo Finance",
         "source": "BigGo Finance"
+      },
+      {
+        "title": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUC1uRlFQWnRDcF9BMnlTZDQ0T0hBTEJkcjdCZVJXaEp3aEtlQzFzc2JaVGFZRXBhZGRpcURrTXYtUmFMMXg2SEtKOW9tQmNsYXR1N0ttNkNxZVZ2eEJkVWpIdzB2UVp2R25BUnN0a29lM0JfZjU0eVJ4aU1yeVl5LXRuX1V0THdqMXVneTd3WlpxZFNfMTNBVA?oc=5",
+        "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
+        "summary": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? The Motley Fool",
+        "source": "The Motley Fool"
       },
       {
         "title": "The real test for the artificial-intelligence buildout is what happens in 2028, analysts say - MarketWatch",
@@ -150,6 +150,13 @@
       }
     ],
     "ms": [
+      {
+        "title": "Real Estate 2026 Outlook - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1dYQVV4LUVjRGo2V1R6UU1hUEZuUFo2c1p3VEVVVS1rVGZfcnFLbk5qcDVOSjlybzhPVUNJNTRYblFRNkFWelo4NHNfMmdHRms3cHFqbHF1NjRCdWFCUXRoMS1OTDVqSVV6SWIyRGFGNEdhVS14MzlHaXJQOXlsTVAtUEM1azdRQkJhREZVOU4tSHpBdUd3MV9hSVp3QjZBN3M4Zm5SMA?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT",
+        "summary": "Real Estate 2026 Outlook Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
       {
         "title": "AI Momentum Bolsters Global Markets - Morgan Stanley",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUhna3M4eVBPZkRlSHNuRl9MalhjWXJXN3M5QVNmVDJ1enhaZzdYOHg3WmlFNjdsMkxwNkhMakV6N3FEcUZyYkRER1ZSR2J5QVVuTHdWZzJ3SHJVWEJuUUw3SXNOZU5pSzVWdXREYTZ2WnlKUmdlMVpGMTdaTHFvRi1EUllqZw?oc=5",
@@ -172,13 +179,6 @@
         "source": "Morgan Stanley"
       },
       {
-        "title": "Real Estate Remains Constructive Amid a Fluid Backdrop - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY190dUdMX0ZEUjU3MjB6NWw2LUw3cjNVbTYzNDNpUlQwR0JPU3VRTFhkcEM5QXhpNWt3eHJibGdfQjJ2OE5GU1dKVnpQa3NfenowSXpXMzNfZkUxTnBzelNZZktodXVzSWVoUVR4ZnZ5WU0ybHRIa3dSMnI3TEtubEVFd1RNUHp4cFNUVzNxdHlyVnNEWHlkdUtuZ2hpVndNcUh5ZnhmUXRZVER3SW1mbXpZaWNiOUdM?oc=5",
-        "pubDate": "Fri, 07 Aug 2026 07:00:00 GMT",
-        "summary": "Real Estate Remains Constructive Amid a Fluid Backdrop Morgan Stanley",
-        "source": "Morgan Stanley"
-      },
-      {
         "title": "Midyear Economic Outlook: AI Drives Resilient Growth - Morgan Stanley",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUVxdWIzZnIzVHI1MXQyQWs4T1ItVkhqTU5aNVJmaFdiX1dzRF94Y2tORG8xcWt6S3FITVRzMDhRcDRPQVh6YnZXd2thdjZ3S3RCTlpWYXpvZXZJaDc4XzlQTll4T2QyNmlWc0U3NzBLUFMwbWp6SER4SDVGZU1BQ1Nicw?oc=5",
         "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
@@ -187,13 +187,6 @@
       }
     ],
     "pimco": [
-      {
-        "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A0d1BSOE13dnp1MTNTZ08yMnZlZ20zNDF0OXBMcDBKZXVwSUh2SU00VU1Ybm9xSTJyM1llbk10dHVOSEJDYURZc0pwbDdONG5fNHE2Ukh3eFRkNU5UeTJkaWN3ZjZVeFVFRG1nejZqT1IwT0pCaHA0c1VMY1hxOUp4NGlNcTItVVRJY1JVLUVUSjNRUEx5NFd0S0NkV0hTUXBhZWpiaw?oc=5",
-        "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "summary": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World Morningstar",
-        "source": "Morningstar"
-      },
       {
         "title": "PDI: Paid To Wait, But Only Just (NYSE:PDI) - Seeking Alpha",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BekoyVHFZQ3FlX0lqM2d0NWJKSkFoMzh0ODhyenppVGYzTFpKdEpuckoyVzFfQ3VOMVNHY2tWNDhhSHh4VlQzTUxIeGczeVc5S3J5NWVENFY5V0lJY1lsZ3IzSGlWTVZvYmhRaHBTLXAwX2JuN3lQdjExYw?oc=5",
@@ -207,6 +200,13 @@
         "pubDate": "Wed, 25 Nov 2026 07:00:50 GMT",
         "summary": "PIMCO: Geopolitics Shape Growth and Inflation Funds Society",
         "source": "Funds Society"
+      },
+      {
+        "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A0d1BSOE13dnp1MTNTZ08yMnZlZ20zNDF0OXBMcDBKZXVwSUh2SU00VU1Ybm9xSTJyM1llbk10dHVOSEJDYURZc0pwbDdONG5fNHE2Ukh3eFRkNU5UeTJkaWN3ZjZVeFVFRG1nejZqT1IwT0pCaHA0c1VMY1hxOUp4NGlNcTItVVRJY1JVLUVUSjNRUEx5NFd0S0NkV0hTUXBhZWpiaw?oc=5",
+        "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
+        "summary": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World Morningstar",
+        "source": "Morningstar"
       },
       {
         "title": "PIMCO & Guggenheim Talk Fixed Income Opportunities for 2027 - ETF Database",
@@ -290,11 +290,11 @@
         "source": "CEOWORLD magazine"
       },
       {
-        "title": "China, Poland central banks lead gold purchases as some nations offload reserves - South China Morning Post",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2dnWDhSNTVOQm5ZandTcF9tRGY1eWtGeTdTTnlHVUZFMmVRd0V1c25Na1BjU3NVNGV1aWlya1NIYnc0Mm9adWJyX2l3QmEwcmRxTXJGa2szSjQ4NFRuRFl5RVUtOC0xM3lyNDVvdlBn0gHWAUFVX3lxTE9FZ3hpVGN6NUlYOFVLbW5DYWNDd0NZaF9jWThFVUljZ2U1cUtGS05JYTBPVGxHODJMX3V5RjdkT2p6NGlkWld4eFZpUGE0RmhyV1QzdVRQNVdCdnd5MHZWWXVsMVF3NmplaGZ6cG1ybi1Jd2ZYMkN4YnNTaTVTOFY1bnB3SlNabTJUMnlBZGVOemc5cGJ2d3RJSEJFY21iSm5XUXYzODcydlcyODRzLUhvdXZBSURaNVROOWNrNUZBYzdaTkVEdTI1WWNicll2MnFNeWJWWXc?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 01:00:09 GMT",
-        "summary": "China, Poland central banks lead gold purchases as some nations offload reserves South China Morning Post",
-        "source": "South China Morning Post"
+        "title": "Central Banks Split on Gold as Price Swings - Yicai Global",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUdrMF96TGtJWi13SW1Kb09SSEh5b1VHVlFTUG1naDVTT1dxeDZGakphV2pKTEpwaFU2bmJTUjE0aDBoWlNOOWM1eGRZSTQ3dGViTldnaEY4UkpxS1dSN3E2U3h4TGFiN1c5U0s1cDhXbjByT3BMQ01YSmhfdXNSeHVn?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 10:45:48 GMT",
+        "summary": "Central Banks Split on Gold as Price Swings Yicai Global",
+        "source": "Yicai Global"
       }
     ]
   },
