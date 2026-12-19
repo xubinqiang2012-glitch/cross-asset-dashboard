@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T23:42:05+00:00",
+  "fetched_at": "2026-12-19T04:35:00+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -17,13 +17,6 @@
         "source": "Bridgewater Associates"
       },
       {
-        "title": "Bridgewater Associates: “AI-Driven Record Capital Expenditure...Winners and Losers Emerge Among Countries and Companies” [fn Market Watch] - 파이낸셜뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yMmVaQ1VWd0lHZldxWnZZSm9zSTM4MlVtVm9qZkpXWjVOSHAzOVhYZmxwTXZXSGRsRHAtcDdmNFZNQnRsYUNjbUUxM0JCRmhIUzVoUW1EOVg?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 05:50:29 GMT",
-        "summary": "Bridgewater Associates: “AI-Driven Record Capital Expenditure...Winners and Losers Emerge Among Countries and Companies” [fn Market Watch] 파이낸셜뉴스",
-        "source": "파이낸셜뉴스"
-      },
-      {
         "title": "Bridgewater China Withstands Rout That Left Quants Reeling - Bloomberg",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3hFbzVQRWF6WWRsdWZReW0tV3B2ckwyRVUwQm9jWVdvRDhFZkY4TF9IZW9xRktKd0FEUzNESExIMTkxTzdoRTB3TDhYcG1GU01HSnFxMnltSVdQZ1hjMEh6amcyOE9IaTJvU0JWbnR2ZmRFaDhGdVpXOUtSeWVUalBFa1hORkFaVWtTVVJULUxhMUlpSl9aVFg0dGdzelpxYm50cTBubE9mQWNIRUUyeXpzR18?oc=5",
         "pubDate": "Tue, 18 Aug 2026 07:00:00 GMT",
@@ -36,6 +29,13 @@
         "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
         "summary": "Bridgewater's flagship macro fund gains 8.1% in first half amid market volatility, sources say Yahoo Finance",
         "source": "Yahoo Finance"
+      },
+      {
+        "title": "Bridgewater Associates: “AI-Driven Record Capital Expenditure...Winners and Losers Emerge Among Countries and Companies” [fn Market Watch] - 파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yMmVaQ1VWd0lHZldxWnZZSm9zSTM4MlVtVm9qZkpXWjVOSHAzOVhYZmxwTXZXSGRsRHAtcDdmNFZNQnRsYUNjbUUxM0JCRmhIUzVoUW1EOVg?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 05:50:29 GMT",
+        "summary": "Bridgewater Associates: “AI-Driven Record Capital Expenditure...Winners and Losers Emerge Among Countries and Companies” [fn Market Watch] 파이낸셜뉴스",
+        "source": "파이낸셜뉴스"
       }
     ],
     "blackrock": [
@@ -54,18 +54,18 @@
         "source": "富途牛牛"
       },
       {
-        "title": "Videos - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHBBdm5LR1VrX1F0cXFPS0JQLXBHUTRIYUdRRGJjVkNabVBEM1VkT0hKcUVIWG1RN09WUkIxSGFzMnZiZUVVd0JTNU9qMUN4Y1VLSkhUeDlRdlFaZk5QUmlPY2xCanNoOWJCSmxZTzJjX1FnQ0VYbFl4cXBLejBiZkE5LVl5UFU3LUE?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-        "summary": "Videos BlackRock",
-        "source": "BlackRock"
-      },
-      {
         "title": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation - Hedge Fund Alpha",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkZFVNUDJRUTNQRFNTcC1jMFBJNnlsdUVhS0NIM3VZNVVvZVNYT1JrX0c5V0ZiVnQ2S21teDVFZWE2cFdFdHdNMHdZZWJPVmZsdXo0S0tRdU40WE91WXdoRkRoMzFGYW5rMXFKbzdOZno1TjYxNlFjeEpfZw?oc=5",
         "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
         "summary": "BlackRock's Fall 2026 Hedge Fund Outlook: Key Themes Are Dispersion, Innovation And Differentiation Hedge Fund Alpha",
         "source": "Hedge Fund Alpha"
+      },
+      {
+        "title": "Videos - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHBBdm5LR1VrX1F0cXFPS0JQLXBHUTRIYUdRRGJjVkNabVBEM1VkT0hKcUVIWG1RN09WUkIxSGFzMnZiZUVVd0JTNU9qMUN4Y1VLSkhUeDlRdlFaZk5QUmlPY2xCanNoOWJCSmxZTzJjX1FnQ0VYbFl4cXBLejBiZkE5LVl5UFU3LUE?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+        "summary": "Videos BlackRock",
+        "source": "BlackRock"
       },
       {
         "title": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance",
@@ -151,13 +151,6 @@
     ],
     "ms": [
       {
-        "title": "Real Estate 2026 Outlook - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1dYQVV4LUVjRGo2V1R6UU1hUEZuUFo2c1p3VEVVVS1rVGZfcnFLbk5qcDVOSjlybzhPVUNJNTRYblFRNkFWelo4NHNfMmdHRms3cHFqbHF1NjRCdWFCUXRoMS1OTDVqSVV6SWIyRGFGNEdhVS14MzlHaXJQOXlsTVAtUEM1azdRQkJhREZVOU4tSHpBdUd3MV9hSVp3QjZBN3M4Zm5SMA?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT",
-        "summary": "Real Estate 2026 Outlook Morgan Stanley",
-        "source": "Morgan Stanley"
-      },
-      {
         "title": "AI Momentum Bolsters Global Markets - Morgan Stanley",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUhna3M4eVBPZkRlSHNuRl9MalhjWXJXN3M5QVNmVDJ1enhaZzdYOHg3WmlFNjdsMkxwNkhMakV6N3FEcUZyYkRER1ZSR2J5QVVuTHdWZzJ3SHJVWEJuUUw3SXNOZU5pSzVWdXREYTZ2WnlKUmdlMVpGMTdaTHFvRi1EUllqZw?oc=5",
         "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
@@ -183,6 +176,13 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY190dUdMX0ZEUjU3MjB6NWw2LUw3cjNVbTYzNDNpUlQwR0JPU3VRTFhkcEM5QXhpNWt3eHJibGdfQjJ2OE5GU1dKVnpQa3NfenowSXpXMzNfZkUxTnBzelNZZktodXVzSWVoUVR4ZnZ5WU0ybHRIa3dSMnI3TEtubEVFd1RNUHp4cFNUVzNxdHlyVnNEWHlkdUtuZ2hpVndNcUh5ZnhmUXRZVER3SW1mbXpZaWNiOUdM?oc=5",
         "pubDate": "Fri, 07 Aug 2026 07:00:00 GMT",
         "summary": "Real Estate Remains Constructive Amid a Fluid Backdrop Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
+      {
+        "title": "Midyear Economic Outlook: AI Drives Resilient Growth - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUVxdWIzZnIzVHI1MXQyQWs4T1ItVkhqTU5aNVJmaFdiX1dzRF94Y2tORG8xcWt6S3FITVRzMDhRcDRPQVh6YnZXd2thdjZ3S3RCTlpWYXpvZXZJaDc4XzlQTll4T2QyNmlWc0U3NzBLUFMwbWp6SER4SDVGZU1BQ1Nicw?oc=5",
+        "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
+        "summary": "Midyear Economic Outlook: AI Drives Resilient Growth Morgan Stanley",
         "source": "Morgan Stanley"
       }
     ],
@@ -262,13 +262,6 @@
     ],
     "wgc": [
       {
-        "title": "State Street sees central banks buying 876 tonnes of gold in 2027 as dollar share slips - investingLive",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXRwS29hUjRrTkpyQjFmc3pINXhRRDRMejE3S1RESVFENUlmdDZDcHBlX2hjUFkzd1o2ZW5MNHo1TkYwbm9hOHdNNldZNGRVQnBHMGpYOTNvYnVYZDZSM2lwV0UwNmEyU05iVlBLbTJqckVCS2R0Ql90MGNCWldESHRaaVIyLTF1NmgyOWN3ZExQV1I1T3VUWk5KOG1kMUx1eGJMemotWWctSVljbzhPZF94Vmp6M1pqd09TZHVYbVdNU1pn?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 02:03:44 GMT",
-        "summary": "State Street sees central banks buying 876 tonnes of gold in 2027 as dollar share slips investingLive",
-        "source": "investingLive"
-      },
-      {
         "title": "In rare move, Australia's central bank pares gold reserves as others buy - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
         "pubDate": "Mon, 14 Dec 2026 23:27:00 GMT",
@@ -283,18 +276,25 @@
         "source": "Kitco"
       },
       {
+        "title": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXFYOUdxU0RFc0FPTC1IeThqd3hSUnF3alRLbVNacDgtaUdUYVZzeWxWZ196US1BcTh4emw5VGozdFV3cDBsVlZiQ21iRFpiXzFYc2EwZklqQm9COHlkSXEzTjZGUHYtTHVXTTdhcTVGX2lNV0ROUUR3Tmt1amxlNW5xZ1VuX2ZVb3l3YnJPeGNGdUFzbzVlaGFmbG9Ub1lmbTRDbXQtLXkweGxVVFJLN1h3MFdrblk?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "summary": "China extends gold-buying streak to 25 months as central bank demand remains strong Kitco",
+        "source": "Kitco"
+      },
+      {
+        "title": "What Central Banks’ Gold Buying Signals About Wealth Preservation: Lessons for Private Investors - CEOWORLD magazine",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWVmY3lKZ2FGdURJNmV5ZE14U1JuQ1hlRm9fWEUzX0VpRWVWbC1EN3Q1U2tsOHpQZHd1MkNMV1RoUWx0S3NrT1Q1aGQ2Tll1cUkwUTVPamZ6SVJXeUVoM2gtSnlndmUzaEE1UEVCRkRTbXhZbGV3VzN2cVQ1ampfTXdvbkdqdGR4Y252QWJKeW1jZUdHVkRsa2o1djUzaVowRUtIcTJRa1BreFh1dno3ZlZiTFYtZFU2bG9wMnhQbWlyUXVFdkE?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 05:28:43 GMT",
+        "summary": "What Central Banks’ Gold Buying Signals About Wealth Preservation: Lessons for Private Investors CEOWORLD magazine",
+        "source": "CEOWORLD magazine"
+      },
+      {
         "title": "China, Poland central banks lead gold purchases as some nations offload reserves - South China Morning Post",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2dnWDhSNTVOQm5ZandTcF9tRGY1eWtGeTdTTnlHVUZFMmVRd0V1c25Na1BjU3NVNGV1aWlya1NIYnc0Mm9adWJyX2l3QmEwcmRxTXJGa2szSjQ4NFRuRFl5RVUtOC0xM3lyNDVvdlBn0gHWAUFVX3lxTE9FZ3hpVGN6NUlYOFVLbW5DYWNDd0NZaF9jWThFVUljZ2U1cUtGS05JYTBPVGxHODJMX3V5RjdkT2p6NGlkWld4eFZpUGE0RmhyV1QzdVRQNVdCdnd5MHZWWXVsMVF3NmplaGZ6cG1ybi1Jd2ZYMkN4YnNTaTVTOFY1bnB3SlNabTJUMnlBZGVOemc5cGJ2d3RJSEJFY21iSm5XUXYzODcydlcyODRzLUhvdXZBSURaNVROOWNrNUZBYzdaTkVEdTI1WWNicll2MnFNeWJWWXc?oc=5",
         "pubDate": "Fri, 18 Dec 2026 01:00:09 GMT",
         "summary": "China, Poland central banks lead gold purchases as some nations offload reserves South China Morning Post",
         "source": "South China Morning Post"
-      },
-      {
-        "title": "Gold Outlook 2027: Navigating the bends - World Gold Council",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
-        "summary": "Gold Outlook 2027: Navigating the bends World Gold Council",
-        "source": "World Gold Council"
       }
     ]
   },
