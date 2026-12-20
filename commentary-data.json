@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T04:22:09+00:00",
+  "fetched_at": "2026-12-20T11:50:35+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -31,19 +31,26 @@
         "source": "Bloomberg"
       },
       {
-        "title": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU0xCMTNkV0ZhT1VxSVlEaWlWNzdfMjdTQUpHclczNm1wdWNyc1Z1ZWNGSVcwYWQ2ZThVU1pWaktEU21iNHhzeHZtcm42OW9VTHRFczZMTjhxYnJoT05XN2N3MEdDcHlUZktyRFQxa3Y3Y3JPbUtHYVd0di1kRnJOb0V2Z044bzYyOFNWLTR2dWoyeFF0bC1wbTNEbmVUYzFsaUNNaHZJMHUxWHlYX09WNTJsTnFsMmNack9FaUx6M2lfZXpYRmxkbG1sRXRvNkdySlRWa0NORi1sSXQ1Y0FRNDhZZHNsMVJwNGk5dFU2a21NVm1IUmJiSWRSNA?oc=5",
-        "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
-        "summary": "Billionaire Ray Dalio's Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them 24/7 Wall St.",
-        "source": "24/7 Wall St."
+        "title": "Bridgewater and Global Citizen Launch 2026 Forecasting the Future Challenge - Global Citizen",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGR4eUVjQmFBWVhCZUhTcWhVTEU5VVY4WlRDMjNuSVAtbDdfemFPNmNiNU5zdnRIN2xleFlfREZTM1RKdVBQRWhpY0FjMXlYQ1FlbGNtTkdxVk9KMjduc0E0RE9XaFFCdUdyRTdndmFvSnpyWTlxMVZlZnJNMEVXRWVxdWJ3MVBVQmlDaDZBeFZlY0s4V0E?oc=5",
+        "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "summary": "Bridgewater and Global Citizen Launch 2026 Forecasting the Future Challenge Global Citizen",
+        "source": "Global Citizen"
       }
     ],
     "blackrock": [
       {
         "title": "Weekly market commentary - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbENTeHZQckVxdzhUX1hiS2tJQk5oSFY0bXBkMmo0RU42NHhpcWV3dUY4M0M4cDhXM2s3UVJTX3BkWTF2ZERidGVleW5MODZ6bzVZdGMyMTFZNDRuRVJPaXcwNmpCWFhUTzRRRUdfSy1zeC1DNktDV3NNQVl0VGRZckR1V0hpZzN4UnN5MHlBV3lyd3dpdXI4?oc=5",
         "pubDate": "Sun, 13 Dec 2026 08:00:00 GMT",
         "summary": "Weekly market commentary BlackRock",
+        "source": "BlackRock"
+      },
+      {
+        "title": "Videos - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHBBdm5LR1VrX1F0cXFPS0JQLXBHUTRIYUdRRGJjVkNabVBEM1VkT0hKcUVIWG1RN09WUkIxSGFzMnZiZUVVd0JTNU9qMUN4Y1VLSkhUeDlRdlFaZk5QUmlPY2xCanNoOWJCSmxZTzJjX1FnQ0VYbFl4cXBLejBiZkE5LVl5UFU3LUE?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+        "summary": "Videos BlackRock",
         "source": "BlackRock"
       },
       {
@@ -66,13 +73,6 @@
         "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
         "summary": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine BigGo Finance",
         "source": "BigGo Finance"
-      },
-      {
-        "title": "Videos - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHBBdm5LR1VrX1F0cXFPS0JQLXBHUTRIYUdRRGJjVkNabVBEM1VkT0hKcUVIWG1RN09WUkIxSGFzMnZiZUVVd0JTNU9qMUN4Y1VLSkhUeDlRdlFaZk5QUmlPY2xCanNoOWJCSmxZTzJjX1FnQ0VYbFl4cXBLejBiZkE5LVl5UFU3LUE?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-        "summary": "Videos BlackRock",
-        "source": "BlackRock"
       }
     ],
     "goldman": [
@@ -151,17 +151,31 @@
     ],
     "ms": [
       {
-        "title": "Stable Growth in 2027 Economic Outlook - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR18tLWpEQUhEVXNjR2VRZ2xrc180R0hvclR2QjBqRXRmenBhb0QzVG9SQzgwNlY5Y3ltbkEyc2Q1X3REZGFudWZMSHBmcDBYTDZzS04xWl9aV0lsUkNPa3lld3UydVJqWDN1RnN5ZEEtbllXdWluYmlXa1pqVFh2emZ3?oc=5",
-        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-        "summary": "Stable Growth in 2027 Economic Outlook Morgan Stanley",
-        "source": "Morgan Stanley"
-      },
-      {
         "title": "Real Estate 2026 Outlook - Morgan Stanley",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1dYQVV4LUVjRGo2V1R6UU1hUEZuUFo2c1p3VEVVVS1rVGZfcnFLbk5qcDVOSjlybzhPVUNJNTRYblFRNkFWelo4NHNfMmdHRms3cHFqbHF1NjRCdWFCUXRoMS1OTDVqSVV6SWIyRGFGNEdhVS14MzlHaXJQOXlsTVAtUEM1azdRQkJhREZVOU4tSHpBdUd3MV9hSVp3QjZBN3M4Zm5SMA?oc=5",
         "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
         "summary": "Real Estate 2026 Outlook Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
+      {
+        "title": "AI Momentum Bolsters Global Markets - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUhna3M4eVBPZkRlSHNuRl9MalhjWXJXN3M5QVNmVDJ1enhaZzdYOHg3WmlFNjdsMkxwNkhMakV6N3FEcUZyYkRER1ZSR2J5QVVuTHdWZzJ3SHJVWEJuUUw3SXNOZU5pSzVWdXREYTZ2WnlKUmdlMVpGMTdaTHFvRi1EUllqZw?oc=5",
+        "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
+        "summary": "AI Momentum Bolsters Global Markets Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
+      {
+        "title": "A New Growth Cycle for Private Markets - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0JidTlvUWlfY1BUdEotejlqZVNVWEZFVGNPV0luWVJydlRpLV8tdGJMMDdOTG42UEppcEdDaWJCcmhqdk9Fa2huVS1zOUQwd0M1ZHh2WkJ4ZE1NQXFaZ0JiRkFFUG96U3lqa2FCSlZ1TmZRaHVJWng3MkxZYkQtNA?oc=5",
+        "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT",
+        "summary": "A New Growth Cycle for Private Markets Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
+      {
+        "title": "Where Macro Meets Micro: Investing Through Structural Change - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQW5SMGNkaVpvNHNmRlUzYmMwM1RJdXhOTVdLTnB2T0w1U21HRzNXMHVURmpSTmhxVTdETWVMT3Z1Nkl3bEk2Y0UxQ3BqV3JmUWpDLS14c3QtOVlPUVlhOWhlM3hqUUd4NlRfVlVlcGE5NGVXWTJTVXhYNnEwRF9OYy1td2h1UzFNdUpTaUNZbms0NURrcTZOWXhmMm9tTkk?oc=5",
+        "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "summary": "Where Macro Meets Micro: Investing Through Structural Change Morgan Stanley",
         "source": "Morgan Stanley"
       },
       {
@@ -170,27 +184,20 @@
         "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
         "summary": "Midyear Economic Outlook: AI Drives Resilient Growth Morgan Stanley",
         "source": "Morgan Stanley"
-      },
-      {
-        "title": "Markets in 2027: Stocks Take the Lead - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTE2UjRDRTBqRElBclJqUE1jaHJLcERZcjRJZE5qeC1OSGFtVDI1bXM4VHVESlMxbVJWMzFXRUkzM0VHb0kxZEJ0V3k0ZkhjeDdlUFNuTm1RWUM0NXpHLTdSU1AxTXBybC1mRHZrQ1RJQjF2aE1JdXF4TTlGcGpfSjR0STROQzdhWVU0ZQ?oc=5",
-        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-        "summary": "Markets in 2027: Stocks Take the Lead Morgan Stanley",
-        "source": "Morgan Stanley"
-      },
-      {
-        "title": "A Bull Case for Latin America - Morgan Stanley",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa1dUTnpCOFBCVGtIUmlZTDloV1g2SFU3QTJ6cFNveDV6eHQ2b29rcjZ2d180Sm9nQzJhMW9uNHBSbzZ1cFRTM29iVWVmT1BNcHRjS3lfRDFFNWFnNFhvZVBUT1d5cUl5cUVJMVZRa1dnY1JqclJIN1RwSkdoNlVPVHVDcng1SEpxZnVCVFRkUkI0Z0pq?oc=5",
-        "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT",
-        "summary": "A Bull Case for Latin America Morgan Stanley",
-        "source": "Morgan Stanley"
       }
     ],
     "pimco": [
       {
+        "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A0d1BSOE13dnp1MTNTZ08yMnZlZ20zNDF0OXBMcDBKZXVwSUh2SU00VU1Ybm9xSTJyM1llbk10dHVOSEJDYURZc0pwbDdONG5fNHE2Ukh3eFRkNU5UeTJkaWN3ZjZVeFVFRG1nejZqT1IwT0pCaHA0c1VMY1hxOUp4NGlNcTItVVRJY1JVLUVUSjNRUEx5NFd0S0NkV0hTUXBhZWpiaw?oc=5",
+        "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
+        "summary": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World Morningstar",
+        "source": "Morningstar"
+      },
+      {
         "title": "PIMCO: Geopolitics Shape Growth and Inflation - Funds Society",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFJYd0Qzb09CcjR4QzBZcndsSUVPbFJxaUUwekl3RXpNMTFQb3otMGl2RklRLUdseWpvOWFFWnhSbGl6eWZaa29weGRSYmZmQXhpbDRBbHlscW92LW1GMWJSbkZTMU1WXzBlQUNCeDlhRkM2U2MtVTUycGJmRncxODg5Y1BpZw?oc=5",
-        "pubDate": "Wed, 25 Nov 2026 07:00:50 GMT",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "summary": "PIMCO: Geopolitics Shape Growth and Inflation Funds Society",
         "source": "Funds Society"
       },
@@ -200,13 +207,6 @@
         "pubDate": "Mon, 14 Dec 2026 13:32:53 GMT",
         "summary": "PDI: Paid To Wait, But Only Just (NYSE:PDI) Seeking Alpha",
         "source": "Seeking Alpha"
-      },
-      {
-        "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3A0d1BSOE13dnp1MTNTZ08yMnZlZ20zNDF0OXBMcDBKZXVwSUh2SU00VU1Ybm9xSTJyM1llbk10dHVOSEJDYURZc0pwbDdONG5fNHE2Ukh3eFRkNU5UeTJkaWN3ZjZVeFVFRG1nejZqT1IwT0pCaHA0c1VMY1hxOUp4NGlNcTItVVRJY1JVLUVUSjNRUEx5NFd0S0NkV0hTUXBhZWpiaw?oc=5",
-        "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "summary": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World Morningstar",
-        "source": "Morningstar"
       },
       {
         "title": "PIMCO & Guggenheim Talk Fixed Income Opportunities for 2027 - ETF Database",
