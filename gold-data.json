@@ -1,13 +1,10 @@
 {
-  "fetched_at": "2026-12-21T15:16:01+00:00",
-  "values": {
-    "real_yield": 2.86
-  },
-  "source_dates": {
-    "real_yield": "2026-12-17"
-  },
+  "fetched_at": "2026-12-21T23:00:20+00:00",
+  "values": {},
+  "source_dates": {},
   "errors": {
     "gold": "HTTP Error 404: Not Found",
-    "dxy": "HTTP Error 404: Not Found"
+    "dxy": "HTTP Error 404: Not Found",
+    "real_yield": "HTTP Error 500: Internal Server Error"
   }
 }

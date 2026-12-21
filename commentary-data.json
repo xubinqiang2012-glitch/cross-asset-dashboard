@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T15:16:00+00:00",
+  "fetched_at": "2026-12-21T23:00:15+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -98,17 +98,17 @@
         "source": "Goldman Sachs"
       },
       {
-        "title": "Weekly Market Monitor - Goldman Sachs Asset Management",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54YmRzTi1fZTZwVmVxZGp3OHdNZ0t0RldQU2hyZUdCMmlFbnJ1amZhWmZPREg0bnRwSmJUMDVRd2hiLURzanlBSXJCN2hkM25lLVI5bkNPR0x0NlFLWk52Wk15dkZ5ZXV0MURHV2JacU1LQ1NBai1FeG5KZw?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-        "summary": "Weekly Market Monitor Goldman Sachs Asset Management",
-        "source": "Goldman Sachs Asset Management"
-      },
-      {
         "title": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows - Goldman Sachs",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVncwVWdFNkk4NnRjbENhTDQwWDlIMklGS19CWVNmM3RwbC11M2l4amROS3IyVG1SbXJUQWZwbWp4OWZjVjh5TWlaaWFaUG9tQWRuZVZPUHZDcU5CaVRHMzhLUS1RYjdkNTdkVml2a2xOandyT25fTTVUZHJhWjVGWkw0djNPMlpicE4xaUp6N3dsN3ZJVHNZNHl0bFZSR1NLU1N2WlU4WlZFWExhZ3JxWg?oc=5",
         "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
         "summary": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows Goldman Sachs",
+        "source": "Goldman Sachs"
+      },
+      {
+        "title": "Investors May Be Overlooking the UK’s Economic Potential - Goldman Sachs",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmNFWTlHWTlrQ1BVQ0kwajg5bVVMeGxvUVpFTHhTTUt5NTYxN3ZUOFJ4V1dPekgzaHl0S0pCYzhQUmpqVm1pY3ZobExoZkxyYWhNYW5IOW1uSXRTMUVEbWJXNGliaUxQN0NKN2laTnhjdWFBNWZKM1d5dXl3alhvdUVBczl5RlBwOW9FMGxuNGExUE12YkNoazRrQklnNUtLcXhRQzlZc1RBdHlUNDZ3TDZ2UUgzcG8?oc=5",
+        "pubDate": "Tue, 02 Jun 2026 07:00:00 GMT",
+        "summary": "Investors May Be Overlooking the UK’s Economic Potential Goldman Sachs",
         "source": "Goldman Sachs"
       }
     ],
@@ -119,6 +119,13 @@
         "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
         "summary": "Patchmageddon J.P. Morgan Private Bank",
         "source": "J.P. Morgan Private Bank"
+      },
+      {
+        "title": "5 Biggest Takeaways From Latest Gambling Report - Front Office Sports",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckdrZC1uS2t2R2NMb25tMlhWNXQtdkFzMW0xMmx1YW9SYmR0Y3Q5bENVRFpqWWtqb1FuWnlMOS1aOUxtVUx4aktINGd1eFVsazFPTHFpdURqRzM1MGUySmhpTG9MTHFROWRuZ2VjN3hPdnIwSDFMM0dIZER3bFlvdnMzOVBidnhjR255cXp6TjEtNnA3cXk5NWVwUjFzUTJoSFp6czBhX0lraVdsQ2FTMk50Rzd5Zw?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "summary": "5 Biggest Takeaways From Latest Gambling Report Front Office Sports",
+        "source": "Front Office Sports"
       },
       {
         "title": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? - The Motley Fool",
@@ -140,13 +147,6 @@
         "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
         "summary": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? Yahoo Finance",
         "source": "Yahoo Finance"
-      },
-      {
-        "title": "Michael Cembalest: Data Centers Could Be a Victim of the Democratic Sweep of Congress - Institutional Investor",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFZkODZpcmE5enNGMVl3bS1TRXF2WjMzU3F6UTR5MVltdjd3ZXdtcnJxMTBRbHFYaWtjOVRPTi10Rk5ZdHAzNW1yOFJmYlpjcUZHSjd5NU8wYlFkTjFoOWZPMm1pcFVBUVoxVEFCREdiSW5wdkNjZHlFN2xOUVU5VE8zZ2dHM2tGRnRxWHBYcUpzNVIyczBWSzhpdV9LaHlCT0QwYWlnWU5ESFJMRllmYUJ0YmlkZlF5QVE?oc=5",
-        "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
-        "summary": "Michael Cembalest: Data Centers Could Be a Victim of the Democratic Sweep of Congress Institutional Investor",
-        "source": "Institutional Investor"
       }
     ],
     "ms": [
