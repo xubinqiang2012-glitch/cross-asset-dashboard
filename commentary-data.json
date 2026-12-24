@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T08:50:27+00:00",
+  "fetched_at": "2026-12-24T17:15:26+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -68,11 +68,11 @@
         "source": "CoinDesk"
       },
       {
-        "title": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbUVhQXhrampGUmw0QWZhTldwMHZ4ZHlxbHlvbFVpNTl2aXJqbVN4X2FldzEwakIwLVA1YktFRnNrcXlZby1sSGVESFlwdXlmMmg4MUxrWl9RSUx2ZjVEZGRQakNqR1pKMWFuYnFXUFdMNDc4SVE?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
-        "summary": "BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine BigGo Finance",
-        "source": "BigGo Finance"
+        "title": "Fall Macro Outlook: Supply in Capital Markets 101 - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQmxXZVMyYVN2TzhDSFJac1JDa1U1eC1HR0Y3Y3RTU0VEZ2wwNUlWOGJseGNxN3BnOUpzYk4tbUZ6N0oyd3ZOOTFDdWt1aVdlcThnV1B2YXVXdnBjQ1BRa1o5T0xXUFV4NVhzbGdzbTA4c2x0ZkxTYS1ramVqMDdtMDBvVQ?oc=5",
+        "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
+        "summary": "Fall Macro Outlook: Supply in Capital Markets 101 BlackRock",
+        "source": "BlackRock"
       }
     ],
     "goldman": [
@@ -82,6 +82,13 @@
         "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
         "summary": "Global Macro Outlook: Steady Baseline, Downside Risks Goldman Sachs",
         "source": "Goldman Sachs"
+      },
+      {
+        "title": "Goldman Sachs’ Top of Mind: The Three Trades That Defined 2026 and Could Come Back to Haunt Us in 2027 - The Dark Side Of The Boom",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2trWTM4RlFKdVg5N01lOENiWncyMlJjUy1jNEdlN1dEOFdjX09ILW1DTzdGb1JGZ09XSEoyYkVIUmh1UFpLZkRKZGZlSjdObFU2M2taazZhTkdSVkNKV2FLUTVLa0wwUTllMXdfaUwyVjBRdkpQWk1MMjZJYmNDTHkxalBfQQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 13:02:33 GMT",
+        "summary": "Goldman Sachs’ Top of Mind: The Three Trades That Defined 2026 and Could Come Back to Haunt Us in 2027 The Dark Side Of The Boom",
+        "source": "The Dark Side Of The Boom"
       },
       {
         "title": "US Market Pulse: 10 for 2027 - Goldman Sachs Asset Management",
@@ -103,13 +110,6 @@
         "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
         "summary": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows Goldman Sachs",
         "source": "Goldman Sachs"
-      },
-      {
-        "title": "Market Know-How 4Q 2026: Yield Ahead - Goldman Sachs Asset Management",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56QlRSLUFNR0lra0dabzgxMTJwWkZRZzh4YnpLUFVncm0xSkZWN0pkaUpjdGY1MGtrVnJpR2gxQVkzNFhCMHJTcXItZk5KQUhBRkdZS0x5VzNMTXp3OEptRWxrWjBTTUdNZk83NVh3VlZRSU0?oc=5",
-        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "summary": "Market Know-How 4Q 2026: Yield Ahead Goldman Sachs Asset Management",
-        "source": "Goldman Sachs Asset Management"
       }
     ],
     "jpm": [
@@ -135,18 +135,18 @@
         "source": "The Motley Fool"
       },
       {
-        "title": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0tnUzRabGFZNVJYWkNKZ0ljblY1Yzk2d2FvOFl3NVBUYVhtLVBsMFlleVltQ3h1dVZyTEhTR2ZiSzBOTUNGcndhNmUtbnBoUVlDZ1ppekp5N3lqYUVSSGt4MTV5RUVibk5idUdHaGtUVDgweTFrSjRXUUJzbWVhU0tLbnJaZl9BdEFpbmZBbmpHcUJ5T1FMZkc2ZlRkUjQyN0pGYUdBWWxzdw?oc=5",
-        "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
-        "summary": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? Yahoo Finance",
-        "source": "Yahoo Finance"
-      },
-      {
         "title": "JPMorgan's Cembalest Says the AI Boom Has Flipped to Borrowed Money — and 2027 Returns Will Halve - BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1Mkh0S0RRNmxNT19Ja1JyQkp4TDczN0FUQXN4YkNBcWFTUElRNVBIRnFwSnZxUjZtSF9MSThCMVpBYy0wM2phTXM2TkZKaXoxSjRHUFRUNXZSalk?oc=5",
         "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
         "summary": "JPMorgan's Cembalest Says the AI Boom Has Flipped to Borrowed Money — and 2027 Returns Will Halve BigGo Finance",
         "source": "BigGo Finance"
+      },
+      {
+        "title": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0tnUzRabGFZNVJYWkNKZ0ljblY1Yzk2d2FvOFl3NVBUYVhtLVBsMFlleVltQ3h1dVZyTEhTR2ZiSzBOTUNGcndhNmUtbnBoUVlDZ1ppekp5N3lqYUVSSGt4MTV5RUVibk5idUdHaGtUVDgweTFrSjRXUUJzbWVhU0tLbnJaZl9BdEFpbmZBbmpHcUJ5T1FMZkc2ZlRkUjQyN0pGYUdBWWxzdw?oc=5",
+        "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
+        "summary": "Top JPMorgan Strategist Michael Cembalest Is \"Cautious\" on AI Stocks. Should You Change Your Investments? Yahoo Finance",
+        "source": "Yahoo Finance"
       }
     ],
     "ms": [
@@ -216,11 +216,11 @@
         "source": "ETF Database"
       },
       {
-        "title": "Family Office Financing Report 2026 Insights & Strategy DXB - Funds Society",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZFR4SVJHSnZHaFJ3LVFMRlJnWUk1ZWZKQVVTYjdBZ1MwVUJ2VU5iRGt1d1VGUGplQm00bVNTbnMxWFBQZHJZb2V1Z2tPdjJTT1gza0E2d3Jtb3FabWkweVFsM21FNEh6QWJPSUR2aEJ4aEVyZk44TFJYTkJvZ3M2TElNTjNuQWZRRVBaSzRVMFk5cDZrMUMweU8tU3dEdGRzZ3ZsWnExNUp2d3Rud0lkdUJMN25xc2VyQ0RSaVVtd2hpM3hUMVBuY0pKbEJUdUlLWXZrSnVsQ0QzeUNrUThjNDdROFdPM2Jr?oc=5",
-        "pubDate": "Wed, 23 Dec 2026 11:23:43 GMT",
-        "summary": "Family Office Financing Report 2026 Insights & Strategy DXB Funds Society",
-        "source": "Funds Society"
+        "title": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3ZIMGF0RUppLTZSMkZ2c1dpbjZBR09LNmxRTEpmXzBmNWZpNkRZc3NkVlUzcUx0SlVSeGlOUDdNMEE0SmJkaGdzbDFlMnQ4d2gtZlRYNjR1azBxOGszcURyaENtYU5NLTZRLUYwTXNhSi15bEs4ZXo2WkVMQnVvYUxWaTJydFl5alhXWXVCaVhoN2o4YTEyTGVmV1RCal8zTzdVdE9SWXdNWmkwUWVR?oc=5",
+        "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
+        "summary": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields Bloomberg.com",
+        "source": "Bloomberg.com"
       }
     ],
     "fed": [
@@ -276,11 +276,11 @@
         "source": "Kitco"
       },
       {
-        "title": "In conversation with World Gold Council’s David Tait: What’s powering global gold demand - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS0REYTBvNUR1ZkFDd2g3Zk42UHNPZ3pmN0lMNDdwSjFxQ2Q3cDd0MlJUblYxaGs2MDQ4ZjFodkMxcXZKRWF6M2JTbkRyT2l6TGlwdkVEUWpUZUQwcHJqSUJzNUNCcEk0dzRfTEZRRHg4a2ZrX2FhQ0I3Vm9sVVNNNC1ubldER2UtQzc3clZUY09scWhkeW5rNUZVakxHUVBtSS1Pek16M0FHR243TjE4MDFSdXhVd3RDb05TTkc4YWlpRG8yc3Jzb3lUSW53dnRGY0cyV2ZabHlyeHBGeGNOR2wtWdIB6gFBVV95cUxORkpBNnp5QVVJZFpfMjZ2aVdSXzd3YUpPSHRNNXNvODdoZEhmSjdzcVpHbElDS1hEY091ZTZjdDc0X0Y1ZWNNeTl1SE5mcWZldGdjZnBWbkZGRmJBQmhOUFJkY3FJVlJ4R2dIZEo3ckJKVk5jdWU2Mlc4dG52X3k3czJ6bk1id0ZWbEhhSlVDTDQyV2dNSGFrc2M3R19YcmRsOVZWeEsydjBwdS01a182akxVSXlmU2l4V09XS0dUazhleHhiZFgxclZ0VktwZUNueEs4d3ZoelAtV3MtcVg3dkNfSU9waFBIR0E?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 01:30:19 GMT",
-        "summary": "In conversation with World Gold Council’s David Tait: What’s powering global gold demand The Indian Express",
-        "source": "The Indian Express"
+        "title": "Gold Demand Trends: Q3 2026 - World Gold Council",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1dpTkVIeDJNeExyczdrWG5IVjFYZUtTdmNoNWdvVkIzcnVJT0V4RDZfOFc4YXc4bGs1N0hSWUNOTENBTmdFRVM1WWYxX0h5d2NrX3pEUkxBN0NKNmNLYmVrdjc0Wl93V2NCTG1jeGN2SWM1eWYyU0szUXBQYkQtdzNYZEhhMmI3MjBn?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "summary": "Gold Demand Trends: Q3 2026 World Gold Council",
+        "source": "World Gold Council"
       },
       {
         "title": "China, Poland central banks lead gold purchases as some nations offload reserves - South China Morning Post",
@@ -290,10 +290,10 @@
         "source": "South China Morning Post"
       },
       {
-        "title": "Gold Demand Trends: Q3 2026 - World Gold Council",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1dpTkVIeDJNeExyczdrWG5IVjFYZUtTdmNoNWdvVkIzcnVJT0V4RDZfOFc4YXc4bGs1N0hSWUNOTENBTmdFRVM1WWYxX0h5d2NrX3pEUkxBN0NKNmNLYmVrdjc0Wl93V2NCTG1jeGN2SWM1eWYyU0szUXBQYkQtdzNYZEhhMmI3MjBn?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-        "summary": "Gold Demand Trends: Q3 2026 World Gold Council",
+        "title": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWlXZjNwd3lZSkZxNHE3Z0xRWlpObmVPcHJ4dnlSTVp2dXNYeU9jVDJ4RU8wRmlocFZVaFBBb0N3QzdhY0gtT2pldWZ5UkEybHJhcTB6cTJ2TEFROTM3ZHA1R0U2TUNrY2tLVm82TnllZW1IeFctb2w1OVZxWDRreV9QY2t3ajU1RXg2dkN0YWQxQQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "summary": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights World Gold Council",
         "source": "World Gold Council"
       }
     ]
