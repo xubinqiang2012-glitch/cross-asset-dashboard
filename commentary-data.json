@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T05:00:29+00:00",
+  "fetched_at": "2026-12-27T12:53:35+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -54,13 +54,6 @@
         "source": "Hedge Fund Alpha"
       },
       {
-        "title": "BlackRock says macro case for BTC is strengthening after record 'up week' volume of 439 million shares in IBIT - CoinDesk",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeVViQUZKNXVtcERHZ2NkcThSQmFTeXFsUXJ4aXJKMVA2ZmNJcVhQbDBqR2dQMlZZZzNjckd4dERxV1F0MV9CZkNqY0RtRzgxTzZ1R3JJOTVfTjhpNFIyRHFTa0pkSEhEYXpkSUx5cFd1WTQzb2Q2NmY4VGdveWxwbndhQzQ2NzZrM2QzTlUza1hKOUN2MURRb2NjQXhqMUE3bzlJbTktOFdrVFRqQ1VQYnNNb1pxTDZ0NGJCN2NJZlNOdHBVakVQUGlQcmx6Und3MnUwTmx5X254aTZJX0FuVHB3?oc=5",
-        "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
-        "summary": "BlackRock says macro case for BTC is strengthening after record 'up week' volume of 439 million shares in IBIT CoinDesk",
-        "source": "CoinDesk"
-      },
-      {
         "title": "Fall Macro Outlook: Supply in Capital Markets 101 - BlackRock",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQmxXZVMyYVN2TzhDSFJac1JDa1U1eC1HR0Y3Y3RTU0VEZ2wwNUlWOGJseGNxN3BnOUpzYk4tbUZ6N0oyd3ZOOTFDdWt1aVdlcThnV1B2YXVXdnBjQ1BRa1o5T0xXUFV4NVhzbGdzbTA4c2x0ZkxTYS1ramVqMDdtMDBvVQ?oc=5",
         "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
@@ -70,9 +63,16 @@
       {
         "title": "BlackRock Institute's Latest Global Investment Outlook: The Macro Landscape Is Evolving, and Three Major Investment Themes Are Emerging - 富途牛牛",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDdmdExQbmZSdnZiTm12X1JSUU1VWk1Ca3I3QjM2bTZFX194c0J5c3pHOC04RFhrTVh4ZDNKeXJUZ0JhbDZzVlhPSTZtbTFfSFJmdFBxSVo0Mm9DTTFEZ3lCTlNLRjdDOW41R2pTZE5zSWtRLVlsSlZFcksyQmdUTU1xY2FnNDhBeWFPcDdOOGxNRDRlckkzZE52Ty1Oc1IzMHlxMkhnX2hXZFhiMDVnUWJVN1JaZHFM?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 03:36:13 GMT",
+        "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
         "summary": "BlackRock Institute's Latest Global Investment Outlook: The Macro Landscape Is Evolving, and Three Major Investment Themes Are Emerging 富途牛牛",
         "source": "富途牛牛"
+      },
+      {
+        "title": "BlackRock says macro case for BTC is strengthening after record 'up week' volume of 439 million shares in IBIT - CoinDesk",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeVViQUZKNXVtcERHZ2NkcThSQmFTeXFsUXJ4aXJKMVA2ZmNJcVhQbDBqR2dQMlZZZzNjckd4dERxV1F0MV9CZkNqY0RtRzgxTzZ1R3JJOTVfTjhpNFIyRHFTa0pkSEhEYXpkSUx5cFd1WTQzb2Q2NmY4VGdveWxwbndhQzQ2NzZrM2QzTlUza1hKOUN2MURRb2NjQXhqMUE3bzlJbTktOFdrVFRqQ1VQYnNNb1pxTDZ0NGJCN2NJZlNOdHBVakVQUGlQcmx6Und3MnUwTmx5X254aTZJX0FuVHB3?oc=5",
+        "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
+        "summary": "BlackRock says macro case for BTC is strengthening after record 'up week' volume of 439 million shares in IBIT CoinDesk",
+        "source": "CoinDesk"
       }
     ],
     "goldman": [
@@ -188,6 +188,13 @@
     ],
     "pimco": [
       {
+        "title": "AI Financing Surpasses $1 Trillion; PIMCO Warns AI Risk Has Escalated to Macroeconomic Risk - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HUFpfenEzN2E4M3ZMRXYtdng1bmlGbXZoTk9zSVFxS1Q3R1lQVVZ1U0tDb2w2M1BoTWV5Ylp6a3FPWFdzN0ZBMV8yY3ZDcGQ5Qm82dUZPYXNMSm5MQnRWczJuY3pFaGZEVXNrT1pTQl9MdWprRlE?oc=5",
+        "pubDate": "Sun, 27 Dec 2026 08:25:00 GMT",
+        "summary": "AI Financing Surpasses $1 Trillion; PIMCO Warns AI Risk Has Escalated to Macroeconomic Risk BigGo Finance",
+        "source": "BigGo Finance"
+      },
+      {
         "title": "Key Scenarios and Themes Defining the 2027 Macro Outlook - Funds Society",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLXFjaFl4UzlSajluSk9Qa3IwQXhMOC1VbVNGM3RreXJaQzF4T2pJWjRlbktzclJwSXFLS05DNVE3R0hPNHczX3BVZlJNN0NzMFpCS1FSNV9VQkFrcXZfSGhLUk1mYnRCRlMwbHFTMkdsNFFjenlsSVZFUGJxSjNwZkxMeUQ4ZG00Rnp6WjhoTTRxS29ybi1lRGVnTWpxTFZkd2xr?oc=5",
         "pubDate": "Wed, 23 Dec 2026 11:15:21 GMT",
@@ -214,13 +221,6 @@
         "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
         "summary": "PDI: Paid To Wait, But Only Just (NYSE:PDI) Seeking Alpha",
         "source": "Seeking Alpha"
-      },
-      {
-        "title": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3ZIMGF0RUppLTZSMkZ2c1dpbjZBR09LNmxRTEpmXzBmNWZpNkRZc3NkVlUzcUx0SlVSeGlOUDdNMEE0SmJkaGdzbDFlMnQ4d2gtZlRYNjR1azBxOGszcURyaENtYU5NLTZRLUYwTXNhSi15bEs4ZXo2WkVMQnVvYUxWaTJydFl5alhXWXVCaVhoN2o4YTEyTGVmV1RCal8zTzdVdE9SWXdNWmkwUWVR?oc=5",
-        "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
-        "summary": "Pimco Says ‘Too Much, Too Fast’ AI Debt Is Stoking Bond Yields Bloomberg.com",
-        "source": "Bloomberg.com"
       }
     ],
     "fed": [
