@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T01:01:29+00:00",
+  "fetched_at": "2026-12-31T09:24:08+00:00",
   "sources": {
     "bridgewater": [
       {
@@ -75,7 +75,43 @@
         "source": "富途牛牛"
       }
     ],
-    "goldman": [],
+    "goldman": [
+      {
+        "title": "Global Macro Outlook: Steady Baseline, Downside Risks - Goldman Sachs",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUllN1FSYlhIRnY2ZmhhNzBBdEF5TWUyaXRWZ0stcTdwSFk3RWktSjhxZ0FVY1lhMDhYZFpHNXM2MVkzYWN5MXZNWk90TWdUUmRnZFVrdm9FekR0SkpPOWYxTFlmR1pxcjBwUEI2MFBkWGpGZHp1UkF6MVVoWnoyblhzRWY1NFdHX3hrS09iMm0xN2RpemdfaG9zOUlkS0pnUXpNZE9LeTZCeGtCdktmcQ?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "summary": "Global Macro Outlook: Steady Baseline, Downside Risks Goldman Sachs",
+        "source": "Goldman Sachs"
+      },
+      {
+        "title": "The Global Economy Is Forecast to Grow 2.8% in 2027 as Oil Prices Decline - Goldman Sachs",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaVN6c05ZMXB0aDFpXzBnazNkc29iejZSdmY4ZGxDYUx1bUFjUlNPVm1sRkljdUlDZnBkUnJVbFVPZU1JMkhid2xRWk1HWXlyV3ZVejBnSm1KeUJyNUgtemRvRnJuUlpDdTlxWXdXNm1QZXFKMExlNVZDOXA1VlotTGNROV82OFE4ODU5aDlZNDhSSmc4YkxGRDhZRXZlWVNGWllDQU1DMUxlc1kwR0xtQzAzMS1OLUZvRm45SHZoQ0FMbmxTVFZ0R3JKVTVQQQ?oc=5",
+        "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "summary": "The Global Economy Is Forecast to Grow 2.8% in 2027 as Oil Prices Decline Goldman Sachs",
+        "source": "Goldman Sachs"
+      },
+      {
+        "title": "US Market Pulse: 10 for 2027 - Goldman Sachs Asset Management",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KMEdjQUdsUmJtNWdoa0ZPYnZkYVJnOXJRa0RqM0xuT0lWZkZ4NlpVcC1aeGU3NjY0RmpZYmh4am1OelZGcHFnYVFIcmRLTXFBZV9YZ28wNHNHUWJKNXBPZ01MMmQxOHRuVmtydnhNWQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "summary": "US Market Pulse: 10 for 2027 Goldman Sachs Asset Management",
+        "source": "Goldman Sachs Asset Management"
+      },
+      {
+        "title": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows - Goldman Sachs",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVncwVWdFNkk4NnRjbENhTDQwWDlIMklGS19CWVNmM3RwbC11M2l4amROS3IyVG1SbXJUQWZwbWp4OWZjVjh5TWlaaWFaUG9tQWRuZVZPUHZDcU5CaVRHMzhLUS1RYjdkNTdkVml2a2xOandyT25fTTVUZHJhWjVGWkw0djNPMlpicE4xaUp6N3dsN3ZJVHNZNHl0bFZSR1NLU1N2WlU4WlZFWExhZ3JxWg?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "summary": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows Goldman Sachs",
+        "source": "Goldman Sachs"
+      },
+      {
+        "title": "Are US Stock Market Valuations Outpacing Fundamentals? - Goldman Sachs",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVm1LUGF1eHpVcVlORmRMWHlrS0x4My1FQ2lldWdQUHlxMXFTMkRSQlJUVzA5UDROeDdfNkpIVENuUUxGeFVSdlhnMHFBOVU4T0YzUnNNeC1HQ1lWaFdGZzJsemRMREdRR1Uzc0RrUnFTbWo1SnE1RDhGdVZnX0RZdG50XzVadGhZVkhZOTBCcWtURVpmNGpWV3VrSk96NnIyYkE?oc=5",
+        "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
+        "summary": "Are US Stock Market Valuations Outpacing Fundamentals? Goldman Sachs",
+        "source": "Goldman Sachs"
+      }
+    ],
     "jpm": [
       {
         "title": "Patchmageddon - J.P. Morgan Private Bank",
@@ -113,7 +149,43 @@
         "source": "BigGo Finance"
       }
     ],
-    "ms": [],
+    "ms": [
+      {
+        "title": "Real Estate 2026 Outlook - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1dYQVV4LUVjRGo2V1R6UU1hUEZuUFo2c1p3VEVVVS1rVGZfcnFLbk5qcDVOSjlybzhPVUNJNTRYblFRNkFWelo4NHNfMmdHRms3cHFqbHF1NjRCdWFCUXRoMS1OTDVqSVV6SWIyRGFGNEdhVS14MzlHaXJQOXlsTVAtUEM1azdRQkJhREZVOU4tSHpBdUd3MV9hSVp3QjZBN3M4Zm5SMA?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "summary": "Real Estate 2026 Outlook Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
+      {
+        "title": "AI Momentum Bolsters Global Markets - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUhna3M4eVBPZkRlSHNuRl9MalhjWXJXN3M5QVNmVDJ1enhaZzdYOHg3WmlFNjdsMkxwNkhMakV6N3FEcUZyYkRER1ZSR2J5QVVuTHdWZzJ3SHJVWEJuUUw3SXNOZU5pSzVWdXREYTZ2WnlKUmdlMVpGMTdaTHFvRi1EUllqZw?oc=5",
+        "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
+        "summary": "AI Momentum Bolsters Global Markets Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
+      {
+        "title": "Stable Growth in 2027 Economic Outlook - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR18tLWpEQUhEVXNjR2VRZ2xrc180R0hvclR2QjBqRXRmenBhb0QzVG9SQzgwNlY5Y3ltbkEyc2Q1X3REZGFudWZMSHBmcDBYTDZzS04xWl9aV0lsUkNPa3lld3UydVJqWDN1RnN5ZEEtbllXdWluYmlXa1pqVFh2emZ3?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "summary": "Stable Growth in 2027 Economic Outlook Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
+      {
+        "title": "A New Growth Cycle for Private Markets - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0JidTlvUWlfY1BUdEotejlqZVNVWEZFVGNPV0luWVJydlRpLV8tdGJMMDdOTG42UEppcEdDaWJCcmhqdk9Fa2huVS1zOUQwd0M1ZHh2WkJ4ZE1NQXFaZ0JiRkFFUG96U3lqa2FCSlZ1TmZRaHVJWng3MkxZYkQtNA?oc=5",
+        "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT",
+        "summary": "A New Growth Cycle for Private Markets Morgan Stanley",
+        "source": "Morgan Stanley"
+      },
+      {
+        "title": "Midyear Economic Outlook: AI Drives Resilient Growth - Morgan Stanley",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUVxdWIzZnIzVHI1MXQyQWs4T1ItVkhqTU5aNVJmaFdiX1dzRF94Y2tORG8xcWt6S3FITVRzMDhRcDRPQVh6YnZXd2thdjZ3S3RCTlpWYXpvZXZJaDc4XzlQTll4T2QyNmlWc0U3NzBLUFMwbWp6SER4SDVGZU1BQ1Nicw?oc=5",
+        "pubDate": "Fri, 15 May 2026 07:00:00 GMT",
+        "summary": "Midyear Economic Outlook: AI Drives Resilient Growth Morgan Stanley",
+        "source": "Morgan Stanley"
+      }
+    ],
     "pimco": [
       {
         "title": "Pimco’s Clarida: Key Bond Market Risks and Opportunities in a Fragmenting World - Morningstar",
@@ -211,27 +283,20 @@
         "source": "Moomoo"
       },
       {
-        "title": "Central bank gold purchases and copper deficit forecasts shape 2027 metals outlook - Traders Union",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSENRTmtEWlQ0ME14d213R0JyWm8zVlhKdlVtYmhacl8xMmhBclBGdEVyNmtFMkVZUXNyUUo0c1hGX0xyWVRDUFhoUnJJVVdaYlFscUgzZXUtZzQ0S2ZlOXhPZUFSWFF4MjZHYnQxVlRSQWFHRi12cTNXd2lMMlpRR0U2MHZVUWNRWXRSZGMxOEM?oc=5",
-        "pubDate": "Wed, 30 Dec 2026 12:18:37 GMT",
-        "summary": "Central bank gold purchases and copper deficit forecasts shape 2027 metals outlook Traders Union",
-        "source": "Traders Union"
+        "title": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmEyRU55YUMyODZqUWpnVk4wdzBCamt3VkFFek1FV01Sc0F1eFlkR0FfZURwbWdZN0RxeUVQWTdCbGpWWE53RkpKM0VTSlpuSnl2am5OaVZET0huRWF6OXFFRkZ4MjlkNm5XcnJBS2Y3V25mQ2pWbExYUmQ5M2d1OFVPRnUxeGRFY0VTUQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "summary": "Central Bank Gold Buying Marches On In October Seeking Alpha",
+        "source": "Seeking Alpha"
       },
       {
-        "title": "Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUzA0ZXItNEpSVVpFMDFJWFhoODVEVFZCX1FGMDJSa1R5T0d0ZHBCT0lBNmh0VTk1ZDhzd2NaLWxNTE01ZmpFWGlXU1loYlhCSlpHZ25yNjdBSFdpUUIzaDY3RVlmeFduVm5JV2d5S3QwaV9ud0h5QXVydnZWUzU0ZF9JTzJpMHhtSzVHZklNSWtEVUdJRm10eGNfMkhWMnpEMERPcUwxaEU5bE9EMHpTY1ViaTBUZ2dWaUN0ZnNDQjRocFlGQldSZ19YUVlaZmRWMkZCNTV3OXJiekxBN0Q0Y0h5OTB1VmI1Y2kzNUJQWDZRUmgtdUNNaGR1cHdWZWpzUWZkUEVuQ05MZ1ZjZlR6UGUwR1M2Z9IBmwJBVV95cUxNY3V4OE5LdlM1WVVDM2dMdVRNLXBjUXBhSmhVX3J3SmtWbUtseGphY0FxWmJBX0RZaFpFUWpYY1ZKYW5kWnozMTgxQ0JsdVdWV2pZc1ladUZrVEFNZFJTVU81MTVSMjh5VHlfOE9BWGpDRU9QOE0xZFBobWNkejZRN2dmRnZPLVBiOVhVTmlFR0VLUmpSc0tRUmxkY3VwRWlTaG9Md3R6dHhfcDFRZzZjaWNVcHlPSUVoM3FyenB6Nk9UMGJaVDA2RXgyU01XaWJVdURVMVdGRnFzMFZ1VkNyb1dYYklHU05oTzVMWEZxdEZJNTFrMFVFNHU2Zm15OWpob3hZblYyMGs3dHhiQ0VnaGg3OHZmd2ttZ2Q4?oc=5",
-        "pubDate": "Wed, 30 Dec 2026 10:40:51 GMT",
-        "summary": "Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council The Economic Times",
-        "source": "The Economic Times"
+        "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94WkdIbVBhbkVEOWsxMmdOMmtTdEVmMEdSa1lzUGdwRWMxV0FhWTM1NDZtX2lMTWdXRnR2M0p6MHA0WGxrV1RhanVmNzJfQXJvRUdLbWlZS2Z0VXVfUmYxb25aS1BMM29yU192SnUyODBsTWhaRGRMTtIBfkFVX3lxTE9mTUdFUnljODNBTlR5VkhmS24xT3BzenBjdU9vRlZTZXlLclM3UkNZSzNXYzNZbzFfT0hmTXR2bUlkQ1NiWDNiajQtdUg2Z3JUS2dCbGJxTXF0YW1GNGp2bGNwbktsZkxnZnRreWdFODNyYzhPRjAwMktpbWF4Zw?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "summary": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs CNBC",
+        "source": "CNBC"
       }
     ]
   },
-  "errors": {
-    "goldman": [
-      "HTTP Error 429: Too Many Requests"
-    ],
-    "ms": [
-      "HTTP Error 429: Too Many Requests"
-    ]
-  }
+  "errors": {}
 }
